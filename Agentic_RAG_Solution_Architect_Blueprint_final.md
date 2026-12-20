@@ -155,3 +155,30 @@ In production, guardrails are externalized into **Policy-as-Code files** (`input
 ## 9. 60-Second Solution Architect Interview Pitch
 
 > *"For enterprise document intelligence, I design a **Hybrid Multimodal & Agentic Architecture** that optimizes for accuracy, latency, and cost. During asynchronous ingestion, an event-driven triage router extracts digital text natively while routing only charts and poor scans to 300-DPI Vision LLMs, backed by a 3-tier deterministic-plus-HITL validation cascade and a Master Patient Index (`master_id`) to resolve cross-system ID mismatches. At query time, a Guardrail-wrapped Supervisor Agent runs inside an async orchestrator connected to federated MCP servers—routing small patient histories (<20k tokens) via Direct Context Injection and large histories via Contextual Hybrid Search, using Pinned Entity State, Query Rewriting, On-Demand Skills, structured JSON handoffs, and Role-Scoped Caching to keep latency under 2 seconds and prevent hallucinations or prompt-injection leaks."*
+
+
+---
+
+## 10. Multi-Industry SaaS Product Architecture (`DocIntel-Platform`)
+
+To commercialize this architecture across multiple verticals (Healthcare, Finance, Insurance, Legal) without duplicating code, the platform separates a **100% Industry-Agnostic Core Engine** from **Declarative Domain Packs**:
+
+### A. Horizontal Core Engine vs. Vertical Domain Packs
+* **Core Engine (`core_engine/` — Written Once, Rust-Ready):** Handles adaptive PDF/VLM triage, schema-driven metadata extraction, Master Entity Resolution (`ME-001`), the 20k-token Direct Context vs. Hybrid RAG router, optional GraphRAG triple extraction, role-scoped caching, and 6-layer guardrail enforcement.
+* **Domain Packs (`domain_packs/<industry>/config.json` — Hot-Swappable Configs):** Externalizes industry-specific document types, extraction fields, entity match keys (`dob` vs. `tax_ein`), GraphRAG toggles (`enable_graph_rag`), compliance skills (`cms1500_billing_audit` vs. `three_way_match_audit`), and regulatory redaction policies.
+
+### B. Multi-Tenant Guardrails: Shared Engine + Industry Policy Configs
+Never write separate guardrail codebases per industry—enforce all 6 guardrail layers in a **shared core middleware** (migrated to a Rust `Axum` edge gateway in production for <1 ms latency and ~20 MB RAM) while loading domain-specific rules from each tenant's policy config:
+
+| Guardrail Layer | Shared Core Engine *(Written Once)* | Healthcare Policy Config *(HIPAA)* | Finance Policy Config *(PCI-DSS / SOX)* |
+| :--- | :--- | :--- | :--- |
+| **1. Input & Direct Injection** | Jailbreak regex scanner, API secret detector (`gsk_...`), and Llama Guard 3 classifier. | Blocks attempts to dump all patient charts or override clinical safeguards. | Blocks attempts to bypass wire limits or alter payment approvals. |
+| **2. Indirect Injection Sandbox** | `<untrusted_document>` XML isolation + control-token stripping. | Neutralizes hidden *"CLAIM PRE-APPROVED"* text inside medical PDFs. | Neutralizes hidden *"INVOICE AUTHORIZED"* text inside vendor PDFs. |
+| **3. Tool & RBAC Matrix** | Generic role-permission check before tool/DB execution. | `receptionist` blocked from `clinical_note`; `auditor` allowed. | `ap_clerk` blocked from `contract_msa`; `controller` allowed. |
+| **4. Outbound PII / PHI Masking** | Generic regex + NER redaction engine (`[REDACTED_X]`). | Masks **MRN, SSN, Patient Phone, DOB**. | Masks **Bank Account #, Routing #, Credit Card PAN, Tax EIN**. |
+| **5. Output & Grounding Gate** | Faithfulness judge (`>= 0.90`), citation verification, and schema checks. | Appends clinical disclaimer; forbids fabricating diagnoses or CPT codes. | Forbids fabricating dollar totals; enforces HITL escalation above `$10,000`. |
+
+### C. Python POC to Rust Production Migration Roadmap
+1. **Edge Security & Guardrail Gateway:** Migrate Python regex/RBAC middleware to **Rust (`Axum` + `Tokio`)** (~20 MB RAM, <1 ms overhead).
+2. **High-Throughput Ingestion & Chunking:** Migrate PDF parsing and tokenization to **Rust (`pdfium-render` + `Rayon` + `tokenizers`)** to bypass Python's GIL across multi-core workers.
+3. **Unified Storage & Hybrid Search:** Consolidate relational metadata, vector embeddings, and Rust-powered BM25 search into **PostgreSQL + `pgvector` + ParadeDB (`pg_search`)** (or **Qdrant**), minimizing infrastructure RAM footprint.
