@@ -1,0 +1,366 @@
+{
+ "doc_type": "itemized_bill",
+ "patient_id": "P018",
+ "name_on_doc": "AMANDA GARCIA",
+ "name_has_typo": false,
+ "identifiers": {
+  "account_no": "38017309",
+  "member_id": "LMH127390859",
+  "facility": "Pinecrest University Hospital"
+ },
+ "statement_date": "2026-08-29",
+ "admit_date": "2026-06-30",
+ "discharge_date": "2026-07-05",
+ "payer": "Liberty Mutual Health (Synthetic)",
+ "total_charges": 22620.75,
+ "insurance_paid": 7108.31,
+ "contractual_adjustment": 13598.63,
+ "deductible": 1000.0,
+ "coinsurance": 913.81,
+ "patient_balance": 1913.81,
+ "line_count": 42,
+ "lines": [
+  {
+   "date": "2026-06-30",
+   "rev": "0128",
+   "code": "",
+   "desc": "R&B ISOLATION ROOM",
+   "qty": 1,
+   "amount": 3420.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0250",
+   "code": "",
+   "desc": "ISONIAZID 300MG TAB",
+   "qty": 1,
+   "amount": 9.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0250",
+   "code": "",
+   "desc": "RIFAMPIN 300MG CAP",
+   "qty": 2,
+   "amount": 29.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0250",
+   "code": "",
+   "desc": "PYRAZINAMIDE 500MG TAB",
+   "qty": 3,
+   "amount": 33.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0250",
+   "code": "",
+   "desc": "ETHAMBUTOL 400MG TAB",
+   "qty": 3,
+   "amount": 24.75
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0270",
+   "code": "",
+   "desc": "MED/SURG SUPPLIES - NON STERILE",
+   "qty": 8,
+   "amount": 144.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0300",
+   "code": "85025",
+   "desc": "CBC W/AUTO DIFF",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0300",
+   "code": "85652",
+   "desc": "SED RATE AUTOMATED",
+   "qty": 1,
+   "amount": 34.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0300",
+   "code": "86140",
+   "desc": "C-REACTIVE PROTEIN",
+   "qty": 1,
+   "amount": 52.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0301",
+   "code": "80053",
+   "desc": "COMPREHEN METABOLIC PANEL",
+   "qty": 1,
+   "amount": 118.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0324",
+   "code": "71046",
+   "desc": "RADIOLOGIC EXAM CHEST 2 VIEWS",
+   "qty": 1,
+   "amount": 488.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-06-30",
+   "rev": "0450",
+   "code": "99285",
+   "desc": "EMERGENCY DEPT VISIT LEVEL 5",
+   "qty": 1,
+   "amount": 2875.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0128",
+   "code": "",
+   "desc": "R&B ISOLATION ROOM",
+   "qty": 1,
+   "amount": 3420.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0250",
+   "code": "",
+   "desc": "ISONIAZID 300MG TAB",
+   "qty": 1,
+   "amount": 9.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0250",
+   "code": "",
+   "desc": "RIFAMPIN 300MG CAP",
+   "qty": 2,
+   "amount": 29.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0250",
+   "code": "",
+   "desc": "PYRAZINAMIDE 500MG TAB",
+   "qty": 3,
+   "amount": 33.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0250",
+   "code": "",
+   "desc": "ETHAMBUTOL 400MG TAB",
+   "qty": 3,
+   "amount": 24.75
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0306",
+   "code": "87116",
+   "desc": "CULTURE, MYCOBACTERIA",
+   "qty": 1,
+   "amount": 142.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0306",
+   "code": "87206",
+   "desc": "SMEAR, FLUORESCENT AND ACID FAST S",
+   "qty": 1,
+   "amount": 61.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-01",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-02",
+   "rev": "0128",
+   "code": "",
+   "desc": "R&B ISOLATION ROOM",
+   "qty": 1,
+   "amount": 3420.0
+  },
+  {
+   "date": "2026-07-02",
+   "rev": "0250",
+   "code": "",
+   "desc": "ISONIAZID 300MG TAB",
+   "qty": 1,
+   "amount": 9.0
+  },
+  {
+   "date": "2026-07-02",
+   "rev": "0250",
+   "code": "",
+   "desc": "RIFAMPIN 300MG CAP",
+   "qty": 2,
+   "amount": 29.0
+  },
+  {
+   "date": "2026-07-02",
+   "rev": "0250",
+   "code": "",
+   "desc": "PYRAZINAMIDE 500MG TAB",
+   "qty": 3,
+   "amount": 33.0
+  },
+  {
+   "date": "2026-07-02",
+   "rev": "0250",
+   "code": "",
+   "desc": "ETHAMBUTOL 400MG TAB",
+   "qty": 3,
+   "amount": 24.75
+  },
+  {
+   "date": "2026-07-02",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-02",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-03",
+   "rev": "0128",
+   "code": "",
+   "desc": "R&B ISOLATION ROOM",
+   "qty": 1,
+   "amount": 3420.0
+  },
+  {
+   "date": "2026-07-03",
+   "rev": "0250",
+   "code": "",
+   "desc": "ISONIAZID 300MG TAB",
+   "qty": 1,
+   "amount": 9.0
+  },
+  {
+   "date": "2026-07-03",
+   "rev": "0250",
+   "code": "",
+   "desc": "RIFAMPIN 300MG CAP",
+   "qty": 2,
+   "amount": 29.0
+  },
+  {
+   "date": "2026-07-03",
+   "rev": "0250",
+   "code": "",
+   "desc": "PYRAZINAMIDE 500MG TAB",
+   "qty": 3,
+   "amount": 33.0
+  },
+  {
+   "date": "2026-07-03",
+   "rev": "0250",
+   "code": "",
+   "desc": "ETHAMBUTOL 400MG TAB",
+   "qty": 3,
+   "amount": 24.75
+  },
+  {
+   "date": "2026-07-03",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-03",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-04",
+   "rev": "0128",
+   "code": "",
+   "desc": "R&B ISOLATION ROOM",
+   "qty": 1,
+   "amount": 3420.0
+  },
+  {
+   "date": "2026-07-04",
+   "rev": "0250",
+   "code": "",
+   "desc": "ISONIAZID 300MG TAB",
+   "qty": 1,
+   "amount": 9.0
+  },
+  {
+   "date": "2026-07-04",
+   "rev": "0250",
+   "code": "",
+   "desc": "RIFAMPIN 300MG CAP",
+   "qty": 2,
+   "amount": 29.0
+  },
+  {
+   "date": "2026-07-04",
+   "rev": "0250",
+   "code": "",
+   "desc": "PYRAZINAMIDE 500MG TAB",
+   "qty": 3,
+   "amount": 33.0
+  },
+  {
+   "date": "2026-07-04",
+   "rev": "0250",
+   "code": "",
+   "desc": "ETHAMBUTOL 400MG TAB",
+   "qty": 3,
+   "amount": 24.75
+  }
+ ],
+ "doc_id": "P018_BILL",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

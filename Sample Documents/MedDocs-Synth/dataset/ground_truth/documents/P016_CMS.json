@@ -1,0 +1,91 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P016",
+ "name_on_doc": "ROGERS, ERIC, B",
+ "dob": "1956-04-05",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "MCR467080416",
+  "group_no": "GRP47279",
+  "account_no": "63803419"
+ },
+ "payer": "Medicare Part B (Synthetic MAC)",
+ "insurance_type": "Medicare",
+ "diagnosis_codes": [
+  "U07.1",
+  "J12.82",
+  "J96.01"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-08-21",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-22",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-23",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-24",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-25",
+   "pos": "21",
+   "cpt": "99238",
+   "description": "HOSPITAL DISCHARGE",
+   "dx_pointer": "AB",
+   "charge": 182.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  }
+ ],
+ "total_charge_per_form": [
+  1203.0
+ ],
+ "rendering_provider": "Mitchell Ross",
+ "rendering_npi": "1216686927",
+ "facility": "Riverbend Regional Medical Center",
+ "facility_npi": "1336125784",
+ "tin": "04-3318821",
+ "hospitalization_from": "2026-08-21",
+ "hospitalization_to": "2026-08-25",
+ "doc_id": "P016_CMS",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

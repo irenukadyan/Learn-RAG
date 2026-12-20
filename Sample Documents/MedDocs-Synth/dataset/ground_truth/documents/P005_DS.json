@@ -1,0 +1,88 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P005",
+ "name_on_doc": "DORSEY, Rebecca",
+ "dob": "1987-04-25",
+ "identifiers": {
+  "mrn": "SA6736582",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "admit_date": "2026-08-20",
+ "discharge_date": "2026-08-22",
+ "los_days": 2,
+ "attending": "Mitchell Ross",
+ "consultant": null,
+ "principal_dx": {
+  "code": "R07.9",
+  "description": "Chest pain, unspecified"
+ },
+ "secondary_dx": [
+  {
+   "code": "I10",
+   "description": "Essential (primary) hypertension"
+  },
+  {
+   "code": "E11.9",
+   "description": "Type 2 diabetes mellitus without complications"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71046",
+   "description": "Radiologic exam chest 2 views"
+  },
+  {
+   "cpt": "93005",
+   "description": "Electrocardiogram, tracing"
+  },
+  {
+   "cpt": "84484",
+   "description": "Troponin, quantitative"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Aspirin",
+   "dose": "81 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Metformin",
+   "dose": "1000 mg",
+   "route": "PO",
+   "frequency": "twice daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Lisinopril",
+   "dose": "20 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Atorvastatin",
+   "dose": "40 mg",
+   "route": "PO",
+   "frequency": "nightly",
+   "duration": "ongoing"
+  }
+ ],
+ "discharge_labs": {
+  "Troponin I, hs": 5.0,
+  "BNP": 45,
+  "HbA1c": 7.6,
+  "Glucose": 117.5,
+  "WBC": 7.6
+ },
+ "pending_results": "None.",
+ "followup_pcp_date": "2026-09-02",
+ "banner_only_on_page_1": true,
+ "doc_id": "P005_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

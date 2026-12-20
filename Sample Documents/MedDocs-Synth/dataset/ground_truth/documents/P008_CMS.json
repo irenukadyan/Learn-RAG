@@ -1,0 +1,91 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P008",
+ "name_on_doc": "WIGGINS, LISA, K",
+ "dob": "2000-11-13",
+ "sex": "F",
+ "identifiers": {
+  "member_id": "LMH571808344",
+  "group_no": "GRP94313",
+  "account_no": "23873974"
+ },
+ "payer": "Liberty Mutual Health (Synthetic)",
+ "insurance_type": "Group Health Plan",
+ "diagnosis_codes": [
+  "J18.9",
+  "J96.01",
+  "E86.0"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-05-22",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1500309905",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-23",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1500309905",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-24",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1500309905",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-25",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1500309905",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-26",
+   "pos": "21",
+   "cpt": "99238",
+   "description": "HOSPITAL DISCHARGE",
+   "dx_pointer": "AB",
+   "charge": 182.0,
+   "units": 1,
+   "rendering_npi": "1500309905",
+   "form_page": 1
+  }
+ ],
+ "total_charge_per_form": [
+  1203.0
+ ],
+ "rendering_provider": "Theresa Martin",
+ "rendering_npi": "1500309905",
+ "facility": "St. Aurelia Community Hospital",
+ "facility_npi": "1922087451",
+ "tin": "04-2290175",
+ "hospitalization_from": "2026-05-22",
+ "hospitalization_to": "2026-05-26",
+ "doc_id": "P008_CMS",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

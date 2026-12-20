@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P013",
+ "name_on_doc": "David N. Gonzalez",
+ "dob": "1972-07-27",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "RB9247450",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "accession": "RAD84363365",
+ "exam": "XR CHEST 1 VIEW (AP PORTABLE)",
+ "cpt": "71045",
+ "exam_date": "2026-10-01",
+ "view": "AP",
+ "findings": "Bilateral patchy peripheral and basilar-predominant airspace opacities. No large pleural effusion. No pneumothorax. Heart size normal.",
+ "impression": [
+  "Bilateral peripheral opacities, a pattern commonly reported with COVID-19 pneumonia; correlate with RT-PCR."
+ ],
+ "radiologist": "Ian Berg",
+ "image": {
+  "source_file": "jkms-35-e79-g001-l-a.jpg",
+  "source_label": "Pneumonia/Viral/COVID-19",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://www.jkms.org/DOIx.php?id=10.3346/jkms.2020.35.e79",
+  "doi": "10.3346/jkms.2020.35.e79"
+ },
+ "negated_findings": [
+  "pneumothorax"
+ ],
+ "doc_id": "P013_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

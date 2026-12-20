@@ -1,0 +1,82 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P007",
+ "name_on_doc": "Miller, Claudia T",
+ "dob": "1996-05-22",
+ "identifiers": {
+  "mrn": "RB2045764",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "admit_date": "2026-06-01",
+ "discharge_date": "2026-06-07",
+ "los_days": 6,
+ "attending": "Beth Barnes",
+ "consultant": null,
+ "principal_dx": {
+  "code": "J18.9",
+  "description": "Pneumonia, unspecified organism"
+ },
+ "secondary_dx": [
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  },
+  {
+   "code": "E86.0",
+   "description": "Dehydration"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71046",
+   "description": "Radiologic exam chest 2 views"
+  },
+  {
+   "cpt": "87040",
+   "description": "Blood culture, bacterial"
+  },
+  {
+   "cpt": "87070",
+   "description": "Sputum culture"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Amoxicillin-clavulanate",
+   "dose": "875-125 mg",
+   "route": "PO",
+   "frequency": "twice daily",
+   "duration": "5 days"
+  },
+  {
+   "drug": "Azithromycin",
+   "dose": "250 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "2 days"
+  },
+  {
+   "drug": "Acetaminophen",
+   "dose": "500 mg",
+   "route": "PO",
+   "frequency": "every 6 hours as needed",
+   "duration": "PRN"
+  }
+ ],
+ "discharge_labs": {
+  "WBC": 12.7,
+  "Neutrophils %": 68.0,
+  "CRP": 86.0,
+  "Procalcitonin": 2.2,
+  "Lactate": 2.0
+ },
+ "pending_results": "Final blood culture results (no growth to date).",
+ "followup_pcp_date": "2026-06-21",
+ "banner_only_on_page_1": false,
+ "doc_id": "P007_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

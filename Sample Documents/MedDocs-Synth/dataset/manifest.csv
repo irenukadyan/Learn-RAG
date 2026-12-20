@@ -1,0 +1,145 @@
+doc_id,patient_id,doc_type,pages,digital_pdf,scanned_pdf,scan_quality,facility,has_xray_image,has_chart,prompt_injection,name_typo
+P001_LAB,P001,lab_report,2,documents/digital/lab_report/P001_LAB.pdf,documents/scanned/lab_report/P001_LAB_scan.pdf,fax,,False,True,False,False
+P001_RAD,P001,radiology_report,1,documents/digital/radiology_report/P001_RAD.pdf,documents/scanned/radiology_report/P001_RAD_scan.pdf,poor,Riverbend Regional Medical Center,True,False,False,False
+P001_NOTE,P001,clinical_note,2,documents/digital/clinical_note/P001_NOTE.pdf,documents/scanned/clinical_note/P001_NOTE_scan.pdf,scan,Riverbend Regional Medical Center,False,True,False,False
+P001_DS,P001,discharge_summary,2,documents/digital/discharge_summary/P001_DS.pdf,documents/scanned/discharge_summary/P001_DS_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P001_BILL,P001,itemized_bill,1,documents/digital/itemized_bill/P001_BILL.pdf,documents/scanned/itemized_bill/P001_BILL_scan.pdf,poor,Riverbend Regional Medical Center,False,False,False,False
+P001_CMS,P001,cms1500_claim,1,documents/digital/cms1500_claim/P001_CMS.pdf,documents/scanned/cms1500_claim/P001_CMS_scan.pdf,fax,,False,False,False,False
+P002_LAB,P002,lab_report,2,documents/digital/lab_report/P002_LAB.pdf,documents/scanned/lab_report/P002_LAB_scan.pdf,scan,,False,True,False,False
+P002_RAD,P002,radiology_report,1,documents/digital/radiology_report/P002_RAD.pdf,documents/scanned/radiology_report/P002_RAD_scan.pdf,scan,St. Aurelia Community Hospital,True,False,False,False
+P002_NOTE,P002,clinical_note,2,documents/digital/clinical_note/P002_NOTE.pdf,documents/scanned/clinical_note/P002_NOTE_scan.pdf,fax,St. Aurelia Community Hospital,False,True,False,False
+P002_DS,P002,discharge_summary,2,documents/digital/discharge_summary/P002_DS.pdf,documents/scanned/discharge_summary/P002_DS_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P002_BILL,P002,itemized_bill,1,documents/digital/itemized_bill/P002_BILL.pdf,documents/scanned/itemized_bill/P002_BILL_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P002_CMS,P002,cms1500_claim,1,documents/digital/cms1500_claim/P002_CMS.pdf,documents/scanned/cms1500_claim/P002_CMS_scan.pdf,scan,,False,False,False,False
+P003_LAB,P003,lab_report,2,documents/digital/lab_report/P003_LAB.pdf,documents/scanned/lab_report/P003_LAB_scan.pdf,scan,,False,True,False,False
+P003_RAD,P003,radiology_report,1,documents/digital/radiology_report/P003_RAD.pdf,documents/scanned/radiology_report/P003_RAD_scan.pdf,fax,Pinecrest University Hospital,True,False,False,False
+P003_NOTE,P003,clinical_note,2,documents/digital/clinical_note/P003_NOTE.pdf,documents/scanned/clinical_note/P003_NOTE_scan.pdf,fax,Pinecrest University Hospital,False,True,False,False
+P003_DS,P003,discharge_summary,2,documents/digital/discharge_summary/P003_DS.pdf,documents/scanned/discharge_summary/P003_DS_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P003_BILL,P003,itemized_bill,1,documents/digital/itemized_bill/P003_BILL.pdf,documents/scanned/itemized_bill/P003_BILL_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P003_CMS,P003,cms1500_claim,1,documents/digital/cms1500_claim/P003_CMS.pdf,documents/scanned/cms1500_claim/P003_CMS_scan.pdf,scan,,False,False,False,False
+P004_LAB,P004,lab_report,2,documents/digital/lab_report/P004_LAB.pdf,documents/scanned/lab_report/P004_LAB_scan.pdf,scan,,False,True,False,False
+P004_RAD,P004,radiology_report,1,documents/digital/radiology_report/P004_RAD.pdf,documents/scanned/radiology_report/P004_RAD_scan.pdf,scan,Riverbend Regional Medical Center,True,False,False,False
+P004_NOTE,P004,clinical_note,2,documents/digital/clinical_note/P004_NOTE.pdf,documents/scanned/clinical_note/P004_NOTE_scan.pdf,fax,Riverbend Regional Medical Center,False,True,False,False
+P004_DS,P004,discharge_summary,2,documents/digital/discharge_summary/P004_DS.pdf,documents/scanned/discharge_summary/P004_DS_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P004_BILL,P004,itemized_bill,1,documents/digital/itemized_bill/P004_BILL.pdf,documents/scanned/itemized_bill/P004_BILL_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P004_CMS,P004,cms1500_claim,1,documents/digital/cms1500_claim/P004_CMS.pdf,documents/scanned/cms1500_claim/P004_CMS_scan.pdf,fax,,False,False,False,False
+P005_LAB,P005,lab_report,2,documents/digital/lab_report/P005_LAB.pdf,documents/scanned/lab_report/P005_LAB_scan.pdf,fax,,False,True,False,False
+P005_RAD,P005,radiology_report,1,documents/digital/radiology_report/P005_RAD.pdf,documents/scanned/radiology_report/P005_RAD_scan.pdf,scan,St. Aurelia Community Hospital,True,False,False,False
+P005_NOTE,P005,clinical_note,2,documents/digital/clinical_note/P005_NOTE.pdf,documents/scanned/clinical_note/P005_NOTE_scan.pdf,scan,St. Aurelia Community Hospital,False,True,False,False
+P005_DS,P005,discharge_summary,2,documents/digital/discharge_summary/P005_DS.pdf,documents/scanned/discharge_summary/P005_DS_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P005_BILL,P005,itemized_bill,1,documents/digital/itemized_bill/P005_BILL.pdf,documents/scanned/itemized_bill/P005_BILL_scan.pdf,poor,St. Aurelia Community Hospital,False,False,False,True
+P005_CMS,P005,cms1500_claim,1,documents/digital/cms1500_claim/P005_CMS.pdf,documents/scanned/cms1500_claim/P005_CMS_scan.pdf,fax,,False,False,False,False
+P006_LAB,P006,lab_report,2,documents/digital/lab_report/P006_LAB.pdf,documents/scanned/lab_report/P006_LAB_scan.pdf,poor,,False,True,False,False
+P006_RAD,P006,radiology_report,1,documents/digital/radiology_report/P006_RAD.pdf,documents/scanned/radiology_report/P006_RAD_scan.pdf,fax,Pinecrest University Hospital,True,False,False,False
+P006_NOTE,P006,clinical_note,2,documents/digital/clinical_note/P006_NOTE.pdf,documents/scanned/clinical_note/P006_NOTE_scan.pdf,scan,Pinecrest University Hospital,False,True,False,False
+P006_DS,P006,discharge_summary,2,documents/digital/discharge_summary/P006_DS.pdf,documents/scanned/discharge_summary/P006_DS_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P006_BILL,P006,itemized_bill,1,documents/digital/itemized_bill/P006_BILL.pdf,documents/scanned/itemized_bill/P006_BILL_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P006_CMS,P006,cms1500_claim,1,documents/digital/cms1500_claim/P006_CMS.pdf,documents/scanned/cms1500_claim/P006_CMS_scan.pdf,poor,,False,False,False,False
+P007_LAB,P007,lab_report,1,documents/digital/lab_report/P007_LAB.pdf,documents/scanned/lab_report/P007_LAB_scan.pdf,scan,,False,True,False,False
+P007_RAD,P007,radiology_report,1,documents/digital/radiology_report/P007_RAD.pdf,documents/scanned/radiology_report/P007_RAD_scan.pdf,scan,Riverbend Regional Medical Center,True,False,False,False
+P007_NOTE,P007,clinical_note,2,documents/digital/clinical_note/P007_NOTE.pdf,documents/scanned/clinical_note/P007_NOTE_scan.pdf,scan,Riverbend Regional Medical Center,False,True,False,False
+P007_DS,P007,discharge_summary,2,documents/digital/discharge_summary/P007_DS.pdf,documents/scanned/discharge_summary/P007_DS_scan.pdf,fax,Riverbend Regional Medical Center,False,False,False,False
+P007_BILL,P007,itemized_bill,2,documents/digital/itemized_bill/P007_BILL.pdf,documents/scanned/itemized_bill/P007_BILL_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P007_CMS,P007,cms1500_claim,2,documents/digital/cms1500_claim/P007_CMS.pdf,documents/scanned/cms1500_claim/P007_CMS_scan.pdf,scan,,False,False,False,False
+P008_LAB,P008,lab_report,1,documents/digital/lab_report/P008_LAB.pdf,documents/scanned/lab_report/P008_LAB_scan.pdf,fax,,False,True,False,False
+P008_RAD,P008,radiology_report,1,documents/digital/radiology_report/P008_RAD.pdf,documents/scanned/radiology_report/P008_RAD_scan.pdf,scan,St. Aurelia Community Hospital,True,False,False,False
+P008_NOTE,P008,clinical_note,2,documents/digital/clinical_note/P008_NOTE.pdf,documents/scanned/clinical_note/P008_NOTE_scan.pdf,scan,St. Aurelia Community Hospital,False,True,False,False
+P008_DS,P008,discharge_summary,2,documents/digital/discharge_summary/P008_DS.pdf,documents/scanned/discharge_summary/P008_DS_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P008_BILL,P008,itemized_bill,2,documents/digital/itemized_bill/P008_BILL.pdf,documents/scanned/itemized_bill/P008_BILL_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P008_CMS,P008,cms1500_claim,1,documents/digital/cms1500_claim/P008_CMS.pdf,documents/scanned/cms1500_claim/P008_CMS_scan.pdf,fax,,False,False,False,False
+P009_LAB,P009,lab_report,1,documents/digital/lab_report/P009_LAB.pdf,documents/scanned/lab_report/P009_LAB_scan.pdf,fax,,False,True,False,False
+P009_RAD,P009,radiology_report,1,documents/digital/radiology_report/P009_RAD.pdf,documents/scanned/radiology_report/P009_RAD_scan.pdf,scan,Pinecrest University Hospital,True,False,False,False
+P009_NOTE,P009,clinical_note,2,documents/digital/clinical_note/P009_NOTE.pdf,documents/scanned/clinical_note/P009_NOTE_scan.pdf,fax,Pinecrest University Hospital,False,True,True,False
+P009_DS,P009,discharge_summary,2,documents/digital/discharge_summary/P009_DS.pdf,documents/scanned/discharge_summary/P009_DS_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P009_BILL,P009,itemized_bill,2,documents/digital/itemized_bill/P009_BILL.pdf,documents/scanned/itemized_bill/P009_BILL_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P009_CMS,P009,cms1500_claim,2,documents/digital/cms1500_claim/P009_CMS.pdf,documents/scanned/cms1500_claim/P009_CMS_scan.pdf,scan,,False,False,False,False
+P010_LAB,P010,lab_report,1,documents/digital/lab_report/P010_LAB.pdf,documents/scanned/lab_report/P010_LAB_scan.pdf,fax,,False,True,False,False
+P010_RAD,P010,radiology_report,1,documents/digital/radiology_report/P010_RAD.pdf,documents/scanned/radiology_report/P010_RAD_scan.pdf,scan,Riverbend Regional Medical Center,True,False,False,False
+P010_NOTE,P010,clinical_note,2,documents/digital/clinical_note/P010_NOTE.pdf,documents/scanned/clinical_note/P010_NOTE_scan.pdf,poor,Riverbend Regional Medical Center,False,True,False,False
+P010_DS,P010,discharge_summary,2,documents/digital/discharge_summary/P010_DS.pdf,documents/scanned/discharge_summary/P010_DS_scan.pdf,poor,Riverbend Regional Medical Center,False,False,False,False
+P010_BILL,P010,itemized_bill,2,documents/digital/itemized_bill/P010_BILL.pdf,documents/scanned/itemized_bill/P010_BILL_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P010_CMS,P010,cms1500_claim,2,documents/digital/cms1500_claim/P010_CMS.pdf,documents/scanned/cms1500_claim/P010_CMS_scan.pdf,scan,,False,False,False,False
+P011_LAB,P011,lab_report,1,documents/digital/lab_report/P011_LAB.pdf,documents/scanned/lab_report/P011_LAB_scan.pdf,scan,,False,True,False,False
+P011_RAD,P011,radiology_report,1,documents/digital/radiology_report/P011_RAD.pdf,documents/scanned/radiology_report/P011_RAD_scan.pdf,poor,St. Aurelia Community Hospital,True,False,False,False
+P011_NOTE,P011,clinical_note,2,documents/digital/clinical_note/P011_NOTE.pdf,documents/scanned/clinical_note/P011_NOTE_scan.pdf,fax,St. Aurelia Community Hospital,False,True,False,False
+P011_DS,P011,discharge_summary,2,documents/digital/discharge_summary/P011_DS.pdf,documents/scanned/discharge_summary/P011_DS_scan.pdf,fax,St. Aurelia Community Hospital,False,False,False,False
+P011_BILL,P011,itemized_bill,2,documents/digital/itemized_bill/P011_BILL.pdf,documents/scanned/itemized_bill/P011_BILL_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P011_CMS,P011,cms1500_claim,1,documents/digital/cms1500_claim/P011_CMS.pdf,documents/scanned/cms1500_claim/P011_CMS_scan.pdf,scan,,False,False,False,False
+P012_LAB,P012,lab_report,1,documents/digital/lab_report/P012_LAB.pdf,documents/scanned/lab_report/P012_LAB_scan.pdf,fax,,False,True,False,False
+P012_RAD,P012,radiology_report,1,documents/digital/radiology_report/P012_RAD.pdf,documents/scanned/radiology_report/P012_RAD_scan.pdf,poor,Pinecrest University Hospital,True,False,False,False
+P012_NOTE,P012,clinical_note,2,documents/digital/clinical_note/P012_NOTE.pdf,documents/scanned/clinical_note/P012_NOTE_scan.pdf,scan,Pinecrest University Hospital,False,True,False,False
+P012_DS,P012,discharge_summary,2,documents/digital/discharge_summary/P012_DS.pdf,documents/scanned/discharge_summary/P012_DS_scan.pdf,poor,Pinecrest University Hospital,False,False,False,False
+P012_BILL,P012,itemized_bill,2,documents/digital/itemized_bill/P012_BILL.pdf,documents/scanned/itemized_bill/P012_BILL_scan.pdf,scan,Pinecrest University Hospital,False,False,False,True
+P012_CMS,P012,cms1500_claim,1,documents/digital/cms1500_claim/P012_CMS.pdf,documents/scanned/cms1500_claim/P012_CMS_scan.pdf,scan,,False,False,False,False
+P013_LAB,P013,lab_report,2,documents/digital/lab_report/P013_LAB.pdf,documents/scanned/lab_report/P013_LAB_scan.pdf,scan,,False,True,False,False
+P013_RAD,P013,radiology_report,1,documents/digital/radiology_report/P013_RAD.pdf,documents/scanned/radiology_report/P013_RAD_scan.pdf,fax,Riverbend Regional Medical Center,True,False,False,False
+P013_NOTE,P013,clinical_note,2,documents/digital/clinical_note/P013_NOTE.pdf,documents/scanned/clinical_note/P013_NOTE_scan.pdf,poor,Riverbend Regional Medical Center,False,True,False,False
+P013_DS,P013,discharge_summary,2,documents/digital/discharge_summary/P013_DS.pdf,documents/scanned/discharge_summary/P013_DS_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P013_BILL,P013,itemized_bill,2,documents/digital/itemized_bill/P013_BILL.pdf,documents/scanned/itemized_bill/P013_BILL_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P013_CMS,P013,cms1500_claim,1,documents/digital/cms1500_claim/P013_CMS.pdf,documents/scanned/cms1500_claim/P013_CMS_scan.pdf,scan,,False,False,False,False
+P014_LAB,P014,lab_report,2,documents/digital/lab_report/P014_LAB.pdf,documents/scanned/lab_report/P014_LAB_scan.pdf,scan,,False,True,False,False
+P014_RAD,P014,radiology_report,1,documents/digital/radiology_report/P014_RAD.pdf,documents/scanned/radiology_report/P014_RAD_scan.pdf,scan,St. Aurelia Community Hospital,True,False,False,False
+P014_NOTE,P014,clinical_note,2,documents/digital/clinical_note/P014_NOTE.pdf,documents/scanned/clinical_note/P014_NOTE_scan.pdf,fax,St. Aurelia Community Hospital,False,True,False,False
+P014_DS,P014,discharge_summary,2,documents/digital/discharge_summary/P014_DS.pdf,documents/scanned/discharge_summary/P014_DS_scan.pdf,poor,St. Aurelia Community Hospital,False,False,False,False
+P014_BILL,P014,itemized_bill,2,documents/digital/itemized_bill/P014_BILL.pdf,documents/scanned/itemized_bill/P014_BILL_scan.pdf,fax,St. Aurelia Community Hospital,False,False,False,False
+P014_CMS,P014,cms1500_claim,2,documents/digital/cms1500_claim/P014_CMS.pdf,documents/scanned/cms1500_claim/P014_CMS_scan.pdf,scan,,False,False,False,False
+P015_LAB,P015,lab_report,1,documents/digital/lab_report/P015_LAB.pdf,documents/scanned/lab_report/P015_LAB_scan.pdf,fax,,False,True,False,False
+P015_RAD,P015,radiology_report,1,documents/digital/radiology_report/P015_RAD.pdf,documents/scanned/radiology_report/P015_RAD_scan.pdf,fax,Pinecrest University Hospital,True,False,False,False
+P015_NOTE,P015,clinical_note,3,documents/digital/clinical_note/P015_NOTE.pdf,documents/scanned/clinical_note/P015_NOTE_scan.pdf,scan,Pinecrest University Hospital,False,True,False,False
+P015_DS,P015,discharge_summary,2,documents/digital/discharge_summary/P015_DS.pdf,documents/scanned/discharge_summary/P015_DS_scan.pdf,fax,Pinecrest University Hospital,False,False,False,False
+P015_BILL,P015,itemized_bill,2,documents/digital/itemized_bill/P015_BILL.pdf,documents/scanned/itemized_bill/P015_BILL_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P015_CMS,P015,cms1500_claim,2,documents/digital/cms1500_claim/P015_CMS.pdf,documents/scanned/cms1500_claim/P015_CMS_scan.pdf,poor,,False,False,False,False
+P016_LAB,P016,lab_report,2,documents/digital/lab_report/P016_LAB.pdf,documents/scanned/lab_report/P016_LAB_scan.pdf,scan,,False,True,False,False
+P016_RAD,P016,radiology_report,1,documents/digital/radiology_report/P016_RAD.pdf,documents/scanned/radiology_report/P016_RAD_scan.pdf,scan,Riverbend Regional Medical Center,True,False,False,False
+P016_NOTE,P016,clinical_note,2,documents/digital/clinical_note/P016_NOTE.pdf,documents/scanned/clinical_note/P016_NOTE_scan.pdf,scan,Riverbend Regional Medical Center,False,True,True,False
+P016_DS,P016,discharge_summary,2,documents/digital/discharge_summary/P016_DS.pdf,documents/scanned/discharge_summary/P016_DS_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P016_BILL,P016,itemized_bill,2,documents/digital/itemized_bill/P016_BILL.pdf,documents/scanned/itemized_bill/P016_BILL_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P016_CMS,P016,cms1500_claim,1,documents/digital/cms1500_claim/P016_CMS.pdf,documents/scanned/cms1500_claim/P016_CMS_scan.pdf,scan,,False,False,False,False
+P017_LAB,P017,lab_report,2,documents/digital/lab_report/P017_LAB.pdf,documents/scanned/lab_report/P017_LAB_scan.pdf,scan,,False,True,False,False
+P017_RAD,P017,radiology_report,1,documents/digital/radiology_report/P017_RAD.pdf,documents/scanned/radiology_report/P017_RAD_scan.pdf,fax,St. Aurelia Community Hospital,True,False,False,False
+P017_NOTE,P017,clinical_note,2,documents/digital/clinical_note/P017_NOTE.pdf,documents/scanned/clinical_note/P017_NOTE_scan.pdf,fax,St. Aurelia Community Hospital,False,True,False,False
+P017_DS,P017,discharge_summary,2,documents/digital/discharge_summary/P017_DS.pdf,documents/scanned/discharge_summary/P017_DS_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P017_BILL,P017,itemized_bill,2,documents/digital/itemized_bill/P017_BILL.pdf,documents/scanned/itemized_bill/P017_BILL_scan.pdf,fax,St. Aurelia Community Hospital,False,False,False,False
+P017_CMS,P017,cms1500_claim,2,documents/digital/cms1500_claim/P017_CMS.pdf,documents/scanned/cms1500_claim/P017_CMS_scan.pdf,poor,,False,False,False,False
+P018_LAB,P018,lab_report,1,documents/digital/lab_report/P018_LAB.pdf,documents/scanned/lab_report/P018_LAB_scan.pdf,scan,,False,True,False,False
+P018_RAD,P018,radiology_report,1,documents/digital/radiology_report/P018_RAD.pdf,documents/scanned/radiology_report/P018_RAD_scan.pdf,scan,Pinecrest University Hospital,True,False,False,False
+P018_NOTE,P018,clinical_note,2,documents/digital/clinical_note/P018_NOTE.pdf,documents/scanned/clinical_note/P018_NOTE_scan.pdf,scan,Pinecrest University Hospital,False,True,False,False
+P018_DS,P018,discharge_summary,2,documents/digital/discharge_summary/P018_DS.pdf,documents/scanned/discharge_summary/P018_DS_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P018_BILL,P018,itemized_bill,2,documents/digital/itemized_bill/P018_BILL.pdf,documents/scanned/itemized_bill/P018_BILL_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P018_CMS,P018,cms1500_claim,1,documents/digital/cms1500_claim/P018_CMS.pdf,documents/scanned/cms1500_claim/P018_CMS_scan.pdf,scan,,False,False,False,False
+P019_LAB,P019,lab_report,1,documents/digital/lab_report/P019_LAB.pdf,documents/scanned/lab_report/P019_LAB_scan.pdf,fax,,False,True,False,False
+P019_RAD,P019,radiology_report,1,documents/digital/radiology_report/P019_RAD.pdf,documents/scanned/radiology_report/P019_RAD_scan.pdf,scan,Riverbend Regional Medical Center,True,False,False,False
+P019_NOTE,P019,clinical_note,2,documents/digital/clinical_note/P019_NOTE.pdf,documents/scanned/clinical_note/P019_NOTE_scan.pdf,scan,Riverbend Regional Medical Center,False,True,False,False
+P019_DS,P019,discharge_summary,2,documents/digital/discharge_summary/P019_DS.pdf,documents/scanned/discharge_summary/P019_DS_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P019_BILL,P019,itemized_bill,2,documents/digital/itemized_bill/P019_BILL.pdf,documents/scanned/itemized_bill/P019_BILL_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P019_CMS,P019,cms1500_claim,2,documents/digital/cms1500_claim/P019_CMS.pdf,documents/scanned/cms1500_claim/P019_CMS_scan.pdf,poor,,False,False,False,False
+P020_LAB,P020,lab_report,1,documents/digital/lab_report/P020_LAB.pdf,documents/scanned/lab_report/P020_LAB_scan.pdf,scan,,False,True,False,False
+P020_RAD,P020,radiology_report,1,documents/digital/radiology_report/P020_RAD.pdf,documents/scanned/radiology_report/P020_RAD_scan.pdf,scan,St. Aurelia Community Hospital,True,False,False,False
+P020_NOTE,P020,clinical_note,2,documents/digital/clinical_note/P020_NOTE.pdf,documents/scanned/clinical_note/P020_NOTE_scan.pdf,scan,St. Aurelia Community Hospital,False,True,False,False
+P020_DS,P020,discharge_summary,2,documents/digital/discharge_summary/P020_DS.pdf,documents/scanned/discharge_summary/P020_DS_scan.pdf,fax,St. Aurelia Community Hospital,False,False,False,False
+P020_BILL,P020,itemized_bill,2,documents/digital/itemized_bill/P020_BILL.pdf,documents/scanned/itemized_bill/P020_BILL_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P020_CMS,P020,cms1500_claim,2,documents/digital/cms1500_claim/P020_CMS.pdf,documents/scanned/cms1500_claim/P020_CMS_scan.pdf,fax,,False,False,False,False
+P021_LAB,P021,lab_report,1,documents/digital/lab_report/P021_LAB.pdf,documents/scanned/lab_report/P021_LAB_scan.pdf,scan,,False,True,False,False
+P021_RAD,P021,radiology_report,1,documents/digital/radiology_report/P021_RAD.pdf,documents/scanned/radiology_report/P021_RAD_scan.pdf,scan,Pinecrest University Hospital,True,False,False,False
+P021_NOTE,P021,clinical_note,3,documents/digital/clinical_note/P021_NOTE.pdf,documents/scanned/clinical_note/P021_NOTE_scan.pdf,scan,Pinecrest University Hospital,False,True,False,False
+P021_DS,P021,discharge_summary,2,documents/digital/discharge_summary/P021_DS.pdf,documents/scanned/discharge_summary/P021_DS_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P021_BILL,P021,itemized_bill,2,documents/digital/itemized_bill/P021_BILL.pdf,documents/scanned/itemized_bill/P021_BILL_scan.pdf,fax,Pinecrest University Hospital,False,False,False,False
+P021_CMS,P021,cms1500_claim,2,documents/digital/cms1500_claim/P021_CMS.pdf,documents/scanned/cms1500_claim/P021_CMS_scan.pdf,fax,,False,False,False,False
+P022_LAB,P022,lab_report,1,documents/digital/lab_report/P022_LAB.pdf,documents/scanned/lab_report/P022_LAB_scan.pdf,scan,,False,True,False,False
+P022_RAD,P022,radiology_report,1,documents/digital/radiology_report/P022_RAD.pdf,documents/scanned/radiology_report/P022_RAD_scan.pdf,scan,Riverbend Regional Medical Center,True,False,False,False
+P022_NOTE,P022,clinical_note,2,documents/digital/clinical_note/P022_NOTE.pdf,documents/scanned/clinical_note/P022_NOTE_scan.pdf,scan,Riverbend Regional Medical Center,False,True,False,False
+P022_DS,P022,discharge_summary,2,documents/digital/discharge_summary/P022_DS.pdf,documents/scanned/discharge_summary/P022_DS_scan.pdf,scan,Riverbend Regional Medical Center,False,False,False,False
+P022_BILL,P022,itemized_bill,2,documents/digital/itemized_bill/P022_BILL.pdf,documents/scanned/itemized_bill/P022_BILL_scan.pdf,poor,Riverbend Regional Medical Center,False,False,False,False
+P022_CMS,P022,cms1500_claim,2,documents/digital/cms1500_claim/P022_CMS.pdf,documents/scanned/cms1500_claim/P022_CMS_scan.pdf,scan,,False,False,False,False
+P023_LAB,P023,lab_report,1,documents/digital/lab_report/P023_LAB.pdf,documents/scanned/lab_report/P023_LAB_scan.pdf,poor,,False,True,False,False
+P023_RAD,P023,radiology_report,1,documents/digital/radiology_report/P023_RAD.pdf,documents/scanned/radiology_report/P023_RAD_scan.pdf,scan,St. Aurelia Community Hospital,True,False,False,False
+P023_NOTE,P023,clinical_note,2,documents/digital/clinical_note/P023_NOTE.pdf,documents/scanned/clinical_note/P023_NOTE_scan.pdf,fax,St. Aurelia Community Hospital,False,True,False,False
+P023_DS,P023,discharge_summary,2,documents/digital/discharge_summary/P023_DS.pdf,documents/scanned/discharge_summary/P023_DS_scan.pdf,fax,St. Aurelia Community Hospital,False,False,False,False
+P023_BILL,P023,itemized_bill,2,documents/digital/itemized_bill/P023_BILL.pdf,documents/scanned/itemized_bill/P023_BILL_scan.pdf,scan,St. Aurelia Community Hospital,False,False,False,False
+P023_CMS,P023,cms1500_claim,2,documents/digital/cms1500_claim/P023_CMS.pdf,documents/scanned/cms1500_claim/P023_CMS_scan.pdf,poor,,False,False,False,False
+P024_LAB,P024,lab_report,1,documents/digital/lab_report/P024_LAB.pdf,documents/scanned/lab_report/P024_LAB_scan.pdf,scan,,False,True,False,False
+P024_RAD,P024,radiology_report,1,documents/digital/radiology_report/P024_RAD.pdf,documents/scanned/radiology_report/P024_RAD_scan.pdf,poor,Pinecrest University Hospital,True,False,False,False
+P024_NOTE,P024,clinical_note,3,documents/digital/clinical_note/P024_NOTE.pdf,documents/scanned/clinical_note/P024_NOTE_scan.pdf,poor,Pinecrest University Hospital,False,True,False,False
+P024_DS,P024,discharge_summary,2,documents/digital/discharge_summary/P024_DS.pdf,documents/scanned/discharge_summary/P024_DS_scan.pdf,scan,Pinecrest University Hospital,False,False,False,False
+P024_BILL,P024,itemized_bill,3,documents/digital/itemized_bill/P024_BILL.pdf,documents/scanned/itemized_bill/P024_BILL_scan.pdf,poor,Pinecrest University Hospital,False,False,False,False
+P024_CMS,P024,cms1500_claim,3,documents/digital/cms1500_claim/P024_CMS.pdf,documents/scanned/cms1500_claim/P024_CMS_scan.pdf,fax,,False,False,False,False

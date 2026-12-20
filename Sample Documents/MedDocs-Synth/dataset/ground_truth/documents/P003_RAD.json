@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P003",
+ "name_on_doc": "Phillips, Christine J",
+ "dob": "1986-10-08",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "PU5961089",
+  "facility": "Pinecrest University Hospital"
+ },
+ "accession": "RAD32140838",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-06-26",
+ "view": "PA",
+ "findings": "The lungs are clear. No focal consolidation, pleural effusion or pneumothorax. Cardiomediastinal silhouette is within normal limits. Osseous structures are intact.",
+ "impression": [
+  "No acute cardiopulmonary abnormality."
+ ],
+ "radiologist": "Natalie Chaney",
+ "image": {
+  "source_file": "16745_3_1.png",
+  "source_label": "No Finding",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/16745",
+  "doi": ""
+ },
+ "negated_findings": [
+  "focal consolidation"
+ ],
+ "doc_id": "P003_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

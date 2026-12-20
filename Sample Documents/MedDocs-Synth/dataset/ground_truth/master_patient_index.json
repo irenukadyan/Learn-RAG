@@ -1,0 +1,626 @@
+[
+ {
+  "patient_id": "P001",
+  "first": "Madeline",
+  "middle": "J",
+  "last": "Miranda",
+  "dob": "1956-03-19",
+  "sex": "F",
+  "address": "1029 Brian Glens, Port Kevin, MA 02123",
+  "mrns": {
+   "F1": "RB5981233",
+   "F2": "SA6309473",
+   "F3": "PU6982839"
+  },
+  "lab_patient_id": "L1-764057",
+  "member_id": "MCR613283795",
+  "payer": "Medicare Part B (Synthetic MAC)",
+  "scenario": "no_finding",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E297152",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-08-02",
+   "discharge": "2026-08-04",
+   "account_no": "84127763"
+  }
+ },
+ {
+  "patient_id": "P002",
+  "first": "Clinton",
+  "middle": "R",
+  "last": "Wright",
+  "dob": "1999-04-21",
+  "sex": "M",
+  "address": "11062 Ryan Squares, North Kenneth, MA 02609",
+  "mrns": {
+   "F1": "RB2397824",
+   "F2": "SA5002470",
+   "F3": "PU6966032"
+  },
+  "lab_patient_id": "L2-545776",
+  "member_id": "CCA550981112",
+  "payer": "Commonwealth Care Alliance (Synthetic)",
+  "scenario": "no_finding",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E597142",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-07-03",
+   "discharge": "2026-07-05",
+   "account_no": "64416889"
+  }
+ },
+ {
+  "patient_id": "P003",
+  "first": "Christine",
+  "middle": "J",
+  "last": "Phillips",
+  "dob": "1986-10-08",
+  "sex": "F",
+  "address": "08544 Harris Ville Suite 761, West Ronald, MA 02787",
+  "mrns": {
+   "F1": "RB1025280",
+   "F2": "SA8324487",
+   "F3": "PU5961089"
+  },
+  "lab_patient_id": "L1-549003",
+  "member_id": "BWH112320064",
+  "payer": "Bluewater Health Plan",
+  "scenario": "no_finding",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E964192",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-06-26",
+   "discharge": "2026-06-28",
+   "account_no": "34433505"
+  }
+ },
+ {
+  "patient_id": "P004",
+  "first": "Savannah",
+  "middle": "K",
+  "last": "Jones",
+  "dob": "1983-07-19",
+  "sex": "F",
+  "address": "926 Moyer Keys Suite 573, New Andrea, MA 01497",
+  "mrns": {
+   "F1": "RB1479200",
+   "F2": "SA1093773",
+   "F3": "PU5164995"
+  },
+  "lab_patient_id": "L2-753961",
+  "member_id": "LMH350332934",
+  "payer": "Liberty Mutual Health (Synthetic)",
+  "scenario": "no_finding",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E231150",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-09-12",
+   "discharge": "2026-09-14",
+   "account_no": "96862384"
+  }
+ },
+ {
+  "patient_id": "P005",
+  "first": "Rebecca",
+  "middle": "J",
+  "last": "Dorsey",
+  "dob": "1987-04-25",
+  "sex": "F",
+  "address": "741 Contreras Island Apt. 023, Rossfurt, MA 02231",
+  "mrns": {
+   "F1": "RB9010094",
+   "F2": "SA6736582",
+   "F3": "PU8486831"
+  },
+  "lab_patient_id": "L1-626058",
+  "member_id": "LMH783640643",
+  "payer": "Liberty Mutual Health (Synthetic)",
+  "scenario": "no_finding",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E925070",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-08-20",
+   "discharge": "2026-08-22",
+   "account_no": "87707825"
+  }
+ },
+ {
+  "patient_id": "P006",
+  "first": "Erik",
+  "middle": "S",
+  "last": "White",
+  "dob": "1957-11-20",
+  "sex": "M",
+  "address": "257 Amanda Heights, Jodyton, MA 02491",
+  "mrns": {
+   "F1": "RB9168737",
+   "F2": "SA8226044",
+   "F3": "PU1463740"
+  },
+  "lab_patient_id": "L2-208163",
+  "member_id": "MCR880082096",
+  "payer": "Medicare Part B (Synthetic MAC)",
+  "scenario": "no_finding",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E910433",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-09-18",
+   "discharge": "2026-09-19",
+   "account_no": "18088493"
+  }
+ },
+ {
+  "patient_id": "P007",
+  "first": "Claudia",
+  "middle": "T",
+  "last": "Miller",
+  "dob": "1996-05-22",
+  "sex": "F",
+  "address": "89708 Shannon Plains, Petermouth, MA 01987",
+  "mrns": {
+   "F1": "RB2045764",
+   "F2": "SA6042800",
+   "F3": "PU6649113"
+  },
+  "lab_patient_id": "L1-251060",
+  "member_id": "LMH225461653",
+  "payer": "Liberty Mutual Health (Synthetic)",
+  "scenario": "bacterial_pneumonia",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E881400",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-06-01",
+   "discharge": "2026-06-07",
+   "account_no": "50615646"
+  }
+ },
+ {
+  "patient_id": "P008",
+  "first": "Lisa",
+  "middle": "K",
+  "last": "Wiggins",
+  "dob": "2000-11-13",
+  "sex": "F",
+  "address": "6933 Herring Road Apt. 696, Johnsonbury, MA 02278",
+  "mrns": {
+   "F1": "RB1734186",
+   "F2": "SA2672587",
+   "F3": "PU1403400"
+  },
+  "lab_patient_id": "L2-120811",
+  "member_id": "LMH571808344",
+  "payer": "Liberty Mutual Health (Synthetic)",
+  "scenario": "bacterial_pneumonia",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E552938",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-05-22",
+   "discharge": "2026-05-26",
+   "account_no": "23873974"
+  }
+ },
+ {
+  "patient_id": "P009",
+  "first": "Regina",
+  "middle": "M",
+  "last": "Powell",
+  "dob": "1986-01-27",
+  "sex": "F",
+  "address": "335 Thomas Crossroad, Lake Catherine, MA 01195",
+  "mrns": {
+   "F1": "RB7779667",
+   "F2": "SA8873429",
+   "F3": "PU2993215"
+  },
+  "lab_patient_id": "L1-315788",
+  "member_id": "CCA946416937",
+  "payer": "Commonwealth Care Alliance (Synthetic)",
+  "scenario": "bacterial_pneumonia",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E682459",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-09-23",
+   "discharge": "2026-09-29",
+   "account_no": "37288009"
+  }
+ },
+ {
+  "patient_id": "P010",
+  "first": "Roy",
+  "middle": "A",
+  "last": "Ryan",
+  "dob": "1981-08-04",
+  "sex": "M",
+  "address": "545 Brandon Club Apt. 353, West Michelle, MA 01476",
+  "mrns": {
+   "F1": "RB3474947",
+   "F2": "SA9763794",
+   "F3": "PU5117831"
+  },
+  "lab_patient_id": "L2-522977",
+  "member_id": "BWH940244011",
+  "payer": "Bluewater Health Plan",
+  "scenario": "bacterial_pneumonia",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E154064",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-08-08",
+   "discharge": "2026-08-14",
+   "account_no": "40328284"
+  }
+ },
+ {
+  "patient_id": "P011",
+  "first": "Kevin",
+  "middle": "J",
+  "last": "Nguyen",
+  "dob": "1950-11-14",
+  "sex": "M",
+  "address": "69475 Shaw Well, Port Amanda, MA 01674",
+  "mrns": {
+   "F1": "RB4262555",
+   "F2": "SA1220102",
+   "F3": "PU7573046"
+  },
+  "lab_patient_id": "L1-315670",
+  "member_id": "MCR752228585",
+  "payer": "Medicare Part B (Synthetic MAC)",
+  "scenario": "bacterial_pneumonia",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E838909",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-06-22",
+   "discharge": "2026-06-27",
+   "account_no": "50159113"
+  }
+ },
+ {
+  "patient_id": "P012",
+  "first": "Joseph",
+  "middle": "E",
+  "last": "Underwood",
+  "dob": "1976-04-15",
+  "sex": "M",
+  "address": "8404 Roberto Fords Suite 593, Williamfurt, MA 01305",
+  "mrns": {
+   "F1": "RB6165758",
+   "F2": "SA8041149",
+   "F3": "PU4640992"
+  },
+  "lab_patient_id": "L2-131780",
+  "member_id": "LMH207769732",
+  "payer": "Liberty Mutual Health (Synthetic)",
+  "scenario": "bacterial_pneumonia",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E604196",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-08-18",
+   "discharge": "2026-08-21",
+   "account_no": "20100892"
+  }
+ },
+ {
+  "patient_id": "P013",
+  "first": "David",
+  "middle": "N",
+  "last": "Gonzalez",
+  "dob": "1972-07-27",
+  "sex": "M",
+  "address": "9252 Green Court Suite 412, New Andrew, MA 01685",
+  "mrns": {
+   "F1": "RB9247450",
+   "F2": "SA8969917",
+   "F3": "PU4803827"
+  },
+  "lab_patient_id": "L1-151269",
+  "member_id": "BWH401565423",
+  "payer": "Bluewater Health Plan",
+  "scenario": "covid",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E901611",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-10-01",
+   "discharge": "2026-10-06",
+   "account_no": "90712174"
+  }
+ },
+ {
+  "patient_id": "P014",
+  "first": "George",
+  "middle": "T",
+  "last": "Brown",
+  "dob": "1984-07-25",
+  "sex": "M",
+  "address": "26268 Larson Fields Suite 436, East Jennifertown, MA 01972",
+  "mrns": {
+   "F1": "RB5684772",
+   "F2": "SA4408880",
+   "F3": "PU5716984"
+  },
+  "lab_patient_id": "L2-713505",
+  "member_id": "LMH541583067",
+  "payer": "Liberty Mutual Health (Synthetic)",
+  "scenario": "covid",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E320430",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-05-28",
+   "discharge": "2026-06-04",
+   "account_no": "15899457"
+  }
+ },
+ {
+  "patient_id": "P015",
+  "first": "Audrey",
+  "middle": "L",
+  "last": "Mccormick",
+  "dob": "1975-06-25",
+  "sex": "F",
+  "address": "73486 Woods Extensions, Ginastad, MA 01545",
+  "mrns": {
+   "F1": "RB3970466",
+   "F2": "SA4483193",
+   "F3": "PU7751931"
+  },
+  "lab_patient_id": "L1-828165",
+  "member_id": "CCA630883057",
+  "payer": "Commonwealth Care Alliance (Synthetic)",
+  "scenario": "covid",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E544406",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-06-23",
+   "discharge": "2026-07-02",
+   "account_no": "55854926"
+  }
+ },
+ {
+  "patient_id": "P016",
+  "first": "Eric",
+  "middle": "B",
+  "last": "Rogers",
+  "dob": "1956-04-05",
+  "sex": "M",
+  "address": "7785 Rose Isle, Maddoxville, MA 01807",
+  "mrns": {
+   "F1": "RB8231891",
+   "F2": "SA4229143",
+   "F3": "PU1017227"
+  },
+  "lab_patient_id": "L2-569361",
+  "member_id": "MCR467080416",
+  "payer": "Medicare Part B (Synthetic MAC)",
+  "scenario": "covid",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E238857",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-08-21",
+   "discharge": "2026-08-25",
+   "account_no": "63803419"
+  }
+ },
+ {
+  "patient_id": "P017",
+  "first": "Denise",
+  "middle": "R",
+  "last": "Garcia",
+  "dob": "1955-09-05",
+  "sex": "F",
+  "address": "76173 Patricia Avenue Apt. 747, Aprilland, MA 01520",
+  "mrns": {
+   "F1": "RB4138305",
+   "F2": "SA7874653",
+   "F3": "PU4902119"
+  },
+  "lab_patient_id": "L1-558368",
+  "member_id": "MCR342144513",
+  "payer": "Medicare Part B (Synthetic MAC)",
+  "scenario": "covid",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E587359",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-07-26",
+   "discharge": "2026-08-01",
+   "account_no": "62909486"
+  }
+ },
+ {
+  "patient_id": "P018",
+  "first": "Amanda",
+  "middle": "K",
+  "last": "Garcia",
+  "dob": "2003-12-21",
+  "sex": "F",
+  "address": "4100 Lee Inlet, Susanfort, MA 01607",
+  "mrns": {
+   "F1": "RB2615201",
+   "F2": "SA3042787",
+   "F3": "PU3808220"
+  },
+  "lab_patient_id": "L2-734129",
+  "member_id": "LMH127390859",
+  "payer": "Liberty Mutual Health (Synthetic)",
+  "scenario": "tb",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E647724",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-06-30",
+   "discharge": "2026-07-05",
+   "account_no": "38017309"
+  }
+ },
+ {
+  "patient_id": "P019",
+  "first": "Stephen",
+  "middle": "J",
+  "last": "Silva",
+  "dob": "1971-01-19",
+  "sex": "M",
+  "address": "6447 Randolph Run Suite 929, Port Rebeccaville, MA 01050",
+  "mrns": {
+   "F1": "RB6080282",
+   "F2": "SA4604230",
+   "F3": "PU3912821"
+  },
+  "lab_patient_id": "L1-996902",
+  "member_id": "CCA861820831",
+  "payer": "Commonwealth Care Alliance (Synthetic)",
+  "scenario": "tb",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E565305",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-08-11",
+   "discharge": "2026-08-17",
+   "account_no": "23934361"
+  }
+ },
+ {
+  "patient_id": "P020",
+  "first": "Ryan",
+  "middle": "D",
+  "last": "Day",
+  "dob": "1980-06-21",
+  "sex": "M",
+  "address": "232 Emily Dale Apt. 177, Port Johnborough, MA 02621",
+  "mrns": {
+   "F1": "RB7857967",
+   "F2": "SA6696936",
+   "F3": "PU8340698"
+  },
+  "lab_patient_id": "L2-749052",
+  "member_id": "CCA598630275",
+  "payer": "Commonwealth Care Alliance (Synthetic)",
+  "scenario": "tb",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E506884",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-05-26",
+   "discharge": "2026-06-02",
+   "account_no": "50574895"
+  }
+ },
+ {
+  "patient_id": "P021",
+  "first": "Juan",
+  "middle": "P",
+  "last": "Ruiz",
+  "dob": "2004-04-04",
+  "sex": "M",
+  "address": "730 White Flat, Darylberg, MA 01682",
+  "mrns": {
+   "F1": "RB2345038",
+   "F2": "SA6801584",
+   "F3": "PU9800773"
+  },
+  "lab_patient_id": "L1-927034",
+  "member_id": "BWH663098945",
+  "payer": "Bluewater Health Plan",
+  "scenario": "tb",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E525848",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-06-21",
+   "discharge": "2026-06-29",
+   "account_no": "46005292"
+  }
+ },
+ {
+  "patient_id": "P022",
+  "first": "Lawrence",
+  "middle": "S",
+  "last": "Carr",
+  "dob": "1985-08-13",
+  "sex": "M",
+  "address": "3006 Simmons Way Suite 138, East Angela, MA 02018",
+  "mrns": {
+   "F1": "RB3651167",
+   "F2": "SA7529995",
+   "F3": "PU3738386"
+  },
+  "lab_patient_id": "L2-918522",
+  "member_id": "BWH291583045",
+  "payer": "Bluewater Health Plan",
+  "scenario": "pcp",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E650131",
+   "facility": "Riverbend Regional Medical Center",
+   "admit": "2026-08-08",
+   "discharge": "2026-08-16",
+   "account_no": "40112323"
+  }
+ },
+ {
+  "patient_id": "P023",
+  "first": "Rachael",
+  "middle": "E",
+  "last": "Bradley",
+  "dob": "1985-09-18",
+  "sex": "F",
+  "address": "100 Jo Springs, Timothyfurt, MA 02688",
+  "mrns": {
+   "F1": "RB7901984",
+   "F2": "SA6878950",
+   "F3": "PU7800126"
+  },
+  "lab_patient_id": "L1-119525",
+  "member_id": "BWH808331648",
+  "payer": "Bluewater Health Plan",
+  "scenario": "pcp",
+  "name_collision_with": null,
+  "encounter": {
+   "id": "E997732",
+   "facility": "St. Aurelia Community Hospital",
+   "admit": "2026-08-11",
+   "discharge": "2026-08-17",
+   "account_no": "19379393"
+  }
+ },
+ {
+  "patient_id": "P024",
+  "first": "Jose",
+  "middle": "S",
+  "last": "Miller",
+  "dob": "1951-10-08",
+  "sex": "M",
+  "address": "6953 Tara Dam Apt. 932, South Nicolemouth, MA 01544",
+  "mrns": {
+   "F1": "RB7153707",
+   "F2": "SA4985981",
+   "F3": "PU6613319"
+  },
+  "lab_patient_id": "L2-353325",
+  "member_id": "MCR899131875",
+  "payer": "Medicare Part B (Synthetic MAC)",
+  "scenario": "pcp",
+  "name_collision_with": "P007 (same surname)",
+  "encounter": {
+   "id": "E444235",
+   "facility": "Pinecrest University Hospital",
+   "admit": "2026-08-21",
+   "discharge": "2026-09-02",
+   "account_no": "50076526"
+  }
+ }
+]

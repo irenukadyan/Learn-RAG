@@ -1,0 +1,38 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P024",
+ "name_on_doc": "Miller, Jose S",
+ "dob": "1951-10-08",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "PU6613319",
+  "facility": "Pinecrest University Hospital"
+ },
+ "accession": "RAD42095026",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-08-21",
+ "view": "PA",
+ "findings": "Bilateral symmetric perihilar ground-glass and reticular interstitial opacities. No focal consolidation. No pleural effusion. No pneumothorax.",
+ "impression": [
+  "Bilateral perihilar interstitial opacities; in an immunocompromised host, Pneumocystis pneumonia is a leading consideration."
+ ],
+ "radiologist": "Isaiah Burns",
+ "image": {
+  "source_file": "pneumocystis-pneumonia-1.jpg",
+  "source_label": "Pneumonia/Fungal/Pneumocystis",
+  "license": "CC BY",
+  "source_url": "https://radiopaedia.org/cases/pneumocystis-pneumonia-1",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax",
+  "focal consolidation"
+ ],
+ "doc_id": "P024_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

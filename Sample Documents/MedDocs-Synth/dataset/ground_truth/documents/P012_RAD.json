@@ -1,0 +1,37 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P012",
+ "name_on_doc": "Underwood, Joseph E",
+ "dob": "1976-04-15",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "PU4640992",
+  "facility": "Pinecrest University Hospital"
+ },
+ "accession": "RAD69340085",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-08-18",
+ "view": "PA",
+ "findings": "Focal airspace consolidation in the right lower lobe with air bronchograms. No pleural effusion. No pneumothorax. Cardiomediastinal silhouette within normal limits.",
+ "impression": [
+  "Right lower lobe consolidation compatible with lobar pneumonia in the appropriate clinical setting. Recommend follow-up radiograph in 6-8 weeks to document resolution."
+ ],
+ "radiologist": "Isaiah Burns",
+ "image": {
+  "source_file": "chlamydia-pneumonia-PA.png",
+  "source_label": "Pneumonia/Bacterial/Chlamydophila",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/chlamydia-pneumonia",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax"
+ ],
+ "doc_id": "P012_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

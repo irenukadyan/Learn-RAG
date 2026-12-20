@@ -1,0 +1,242 @@
+[
+ {
+  "file": "covid-19-pneumonia-58-prior.jpg",
+  "finding": "No Finding",
+  "sex": "F",
+  "age": 70,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-58?lang=us",
+  "doi": ""
+ },
+ {
+  "file": "16745_2_1.PNG",
+  "finding": "No Finding",
+  "sex": "M",
+  "age": 27,
+  "view": "PA",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/16745",
+  "doi": ""
+ },
+ {
+  "file": "16745_3_1.png",
+  "finding": "No Finding",
+  "sex": "F",
+  "age": 39,
+  "view": "PA",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/16745",
+  "doi": ""
+ },
+ {
+  "file": "16745_6_1.png",
+  "finding": "No Finding",
+  "sex": NaN,
+  "age": 43,
+  "view": "PA",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/16745",
+  "doi": ""
+ },
+ {
+  "file": "2c35005f.jpg",
+  "finding": "No Finding",
+  "sex": "F",
+  "age": null,
+  "view": "PA",
+  "license": "CC BY 3.0",
+  "source_url": "https://github.com/ml-workgroup/covid-19-image-repository",
+  "doi": "10.6084/m9.figshare.12275009"
+ },
+ {
+  "file": "ada8c494.jpg",
+  "finding": "No Finding",
+  "sex": "M",
+  "age": null,
+  "view": "PA",
+  "license": "CC BY 3.0",
+  "source_url": "https://github.com/ml-workgroup/covid-19-image-repository",
+  "doi": "10.6084/m9.figshare.12275009"
+ },
+ {
+  "file": "pneumonia-7.jpg",
+  "finding": "Pneumonia/Bacterial/Streptococcus",
+  "sex": "F",
+  "age": 30,
+  "view": "AP",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/pneumonia-7",
+  "doi": ""
+ },
+ {
+  "file": "streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day0.jpg",
+  "finding": "Pneumonia/Bacterial/Streptococcus",
+  "sex": "F",
+  "age": 25,
+  "view": "AP",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/streptococcus-pneumoniae-pneumonia-temporal-evolution-1",
+  "doi": ""
+ },
+ {
+  "file": "pneumococcal-pneumonia-day0.jpg",
+  "finding": "Pneumonia/Bacterial/Streptococcus",
+  "sex": "F",
+  "age": 40,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/pneumococcal-pneumonia",
+  "doi": ""
+ },
+ {
+  "file": "parapneumonic-effusion-1-PA.png",
+  "finding": "Pneumonia/Bacterial/Streptococcus",
+  "sex": "M",
+  "age": 45,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/parapneumonic-effusion-1",
+  "doi": ""
+ },
+ {
+  "file": "right-upper-lobe-pneumonia-9-PA.jpg",
+  "finding": "Pneumonia/Bacterial/Streptococcus",
+  "sex": "M",
+  "age": 75,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/right-upper-lobe-pneumonia-9",
+  "doi": ""
+ },
+ {
+  "file": "chlamydia-pneumonia-PA.png",
+  "finding": "Pneumonia/Bacterial/Chlamydophila",
+  "sex": "M",
+  "age": 50,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/chlamydia-pneumonia",
+  "doi": ""
+ },
+ {
+  "file": "jkms-35-e79-g001-l-a.jpg",
+  "finding": "Pneumonia/Viral/COVID-19",
+  "sex": "M",
+  "age": 54,
+  "view": "AP",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://www.jkms.org/DOIx.php?id=10.3346/jkms.2020.35.e79",
+  "doi": "10.3346/jkms.2020.35.e79"
+ },
+ {
+  "file": "covid-19-pneumonia-15-PA.jpg",
+  "finding": "Pneumonia/Viral/COVID-19",
+  "sex": "M",
+  "age": null,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-15",
+  "doi": ""
+ },
+ {
+  "file": "covid-19-pneumonia-2.jpg",
+  "finding": "Pneumonia/Viral/COVID-19",
+  "sex": "F",
+  "age": 50,
+  "view": "AP",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-2",
+  "doi": ""
+ },
+ {
+  "file": "covid-19-pneumonia-7-PA.jpg",
+  "finding": "Pneumonia/Viral/COVID-19",
+  "sex": "M",
+  "age": 70,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-7",
+  "doi": ""
+ },
+ {
+  "file": "covid-19-pneumonia-14-PA.png",
+  "finding": "Pneumonia/Viral/COVID-19",
+  "sex": "F",
+  "age": 70,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-14",
+  "doi": ""
+ },
+ {
+  "file": "000012.jpg",
+  "finding": "Tuberculosis",
+  "sex": "F",
+  "age": 21,
+  "view": "AP",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/10096",
+  "doi": ""
+ },
+ {
+  "file": "000003-1.jpg",
+  "finding": "Tuberculosis",
+  "sex": "M",
+  "age": 55,
+  "view": "PA",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/12822",
+  "doi": ""
+ },
+ {
+  "file": "000001-4.png",
+  "finding": "Tuberculosis",
+  "sex": "M",
+  "age": 45,
+  "view": "PA",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/10304",
+  "doi": ""
+ },
+ {
+  "file": "000001-18.jpg",
+  "finding": "Tuberculosis",
+  "sex": "M",
+  "age": 20,
+  "view": "PA",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/4210",
+  "doi": ""
+ },
+ {
+  "file": "pneumocystis-pneumonia-2-PA.png",
+  "finding": "Pneumonia/Fungal/Pneumocystis",
+  "sex": "M",
+  "age": 40,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/pneumocystis-pneumonia-2",
+  "doi": ""
+ },
+ {
+  "file": "pneumocystis-jirovecii-pneumonia-3-1.jpg",
+  "finding": "Pneumonia/Fungal/Pneumocystis",
+  "sex": "F",
+  "age": 40,
+  "view": "PA",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/pneumocystis-jirovecii-pneumonia-3",
+  "doi": ""
+ },
+ {
+  "file": "pneumocystis-pneumonia-1.jpg",
+  "finding": "Pneumonia/Fungal/Pneumocystis",
+  "sex": NaN,
+  "age": null,
+  "view": "PA",
+  "license": "CC BY",
+  "source_url": "https://radiopaedia.org/cases/pneumocystis-pneumonia-1",
+  "doi": ""
+ }
+]

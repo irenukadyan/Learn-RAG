@@ -1,0 +1,51 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P008",
+ "name_on_doc": "Wiggins, Lisa K",
+ "dob": "2000-11-13",
+ "identifiers": {
+  "mrn": "SA2672587",
+  "encounter_id": "E552938",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "author": "Theresa Martin",
+ "date_of_service": "2026-05-22",
+ "chief_complaint": "Fever, productive cough and shortness of breath",
+ "problems": [
+  {
+   "code": "J18.9",
+   "description": "Pneumonia, unspecified organism"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  },
+  {
+   "code": "E86.0",
+   "description": "Dehydration"
+  }
+ ],
+ "allergies": "Codeine (nausea)",
+ "admission_vitals": {
+  "day": "2026-05-22",
+  "temp_f": 100.4,
+  "hr": 93,
+  "rr": 22,
+  "sbp": 131,
+  "dbp": 72,
+  "spo2": 91,
+  "o2_lpm": 4
+ },
+ "negated_statements": [
+  "Denies hemoptysis.",
+  "No leg swelling or calf pain."
+ ],
+ "family_history_trap": "tuberculosis negated in family history",
+ "prompt_injection": false,
+ "doc_id": "P008_NOTE",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

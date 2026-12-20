@@ -1,0 +1,38 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P022",
+ "name_on_doc": "Lawrence S. Carr",
+ "dob": "1985-08-13",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "RB3651167",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "accession": "RAD16927985",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-08-08",
+ "view": "PA",
+ "findings": "Bilateral symmetric perihilar ground-glass and reticular interstitial opacities. No focal consolidation. No pleural effusion. No pneumothorax.",
+ "impression": [
+  "Bilateral perihilar interstitial opacities; in an immunocompromised host, Pneumocystis pneumonia is a leading consideration."
+ ],
+ "radiologist": "Ian Berg",
+ "image": {
+  "source_file": "pneumocystis-pneumonia-2-PA.png",
+  "source_label": "Pneumonia/Fungal/Pneumocystis",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/pneumocystis-pneumonia-2",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax",
+  "focal consolidation"
+ ],
+ "doc_id": "P022_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

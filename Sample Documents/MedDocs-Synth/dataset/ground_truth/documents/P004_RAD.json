@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P004",
+ "name_on_doc": "Savannah K. Jones",
+ "dob": "1983-07-19",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "RB1479200",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "accession": "RAD57709585",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-09-12",
+ "view": "PA",
+ "findings": "The lungs are clear. No focal consolidation, pleural effusion or pneumothorax. Cardiomediastinal silhouette is within normal limits. Osseous structures are intact.",
+ "impression": [
+  "No acute cardiopulmonary abnormality."
+ ],
+ "radiologist": "Christine Coleman",
+ "image": {
+  "source_file": "16745_6_1.png",
+  "source_label": "No Finding",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/16745",
+  "doi": ""
+ },
+ "negated_findings": [
+  "focal consolidation"
+ ],
+ "doc_id": "P004_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

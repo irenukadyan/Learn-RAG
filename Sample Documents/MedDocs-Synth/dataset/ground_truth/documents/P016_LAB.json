@@ -1,0 +1,258 @@
+{
+ "doc_type": "lab_report",
+ "patient_id": "P016",
+ "name_on_doc": "ROGERS, ERIC B",
+ "dob": "1956-04-05",
+ "sex": "M",
+ "identifiers": {
+  "lab_patient_id": "L2-569361"
+ },
+ "accession": "L2262337630",
+ "collected": "2026-08-21",
+ "ordering_provider": "Mitchell Ross",
+ "ordering_npi": "1216686927",
+ "performing_lab": "NorthStar Diagnostic Services",
+ "results": [
+  {
+   "test": "WBC",
+   "value": 8.7,
+   "unit": "x10^3/uL",
+   "flag": "",
+   "ref_low": 4.0,
+   "ref_high": 11.0,
+   "loinc": "6690-2",
+   "critical": false
+  },
+  {
+   "test": "Hemoglobin",
+   "value": 15.4,
+   "unit": "g/dL",
+   "flag": "",
+   "ref_low": 12.0,
+   "ref_high": 17.5,
+   "loinc": "718-7",
+   "critical": false
+  },
+  {
+   "test": "Hematocrit",
+   "value": 45.7,
+   "unit": "%",
+   "flag": "",
+   "ref_low": 36.0,
+   "ref_high": 52.0,
+   "loinc": "4544-3",
+   "critical": false
+  },
+  {
+   "test": "Platelets",
+   "value": 307,
+   "unit": "x10^3/uL",
+   "flag": "",
+   "ref_low": 150,
+   "ref_high": 400,
+   "loinc": "777-3",
+   "critical": false
+  },
+  {
+   "test": "Neutrophils %",
+   "value": 49.0,
+   "unit": "%",
+   "flag": "",
+   "ref_low": 40.0,
+   "ref_high": 75.0,
+   "loinc": "770-8",
+   "critical": false
+  },
+  {
+   "test": "Lymphocytes %",
+   "value": 10.9,
+   "unit": "%",
+   "flag": "L",
+   "ref_low": 20.0,
+   "ref_high": 45.0,
+   "loinc": "736-9",
+   "critical": false
+  },
+  {
+   "test": "Lymphocytes, Absolute",
+   "value": 0.6,
+   "unit": "x10^3/uL",
+   "flag": "L",
+   "ref_low": 1.0,
+   "ref_high": 4.8,
+   "loinc": "731-0",
+   "critical": false
+  },
+  {
+   "test": "Sodium",
+   "value": 137.4,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 136,
+   "ref_high": 145,
+   "loinc": "2951-2",
+   "critical": false
+  },
+  {
+   "test": "Potassium",
+   "value": 4.2,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 3.5,
+   "ref_high": 5.1,
+   "loinc": "2823-3",
+   "critical": false
+  },
+  {
+   "test": "Chloride",
+   "value": 103.5,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 98,
+   "ref_high": 107,
+   "loinc": "2075-0",
+   "critical": false
+  },
+  {
+   "test": "CO2",
+   "value": 24.5,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 22,
+   "ref_high": 29,
+   "loinc": "2028-9",
+   "critical": false
+  },
+  {
+   "test": "BUN",
+   "value": 13.3,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 7,
+   "ref_high": 20,
+   "loinc": "3094-0",
+   "critical": false
+  },
+  {
+   "test": "Creatinine",
+   "value": 1.1,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 0.6,
+   "ref_high": 1.3,
+   "loinc": "2160-0",
+   "critical": false
+  },
+  {
+   "test": "Glucose",
+   "value": 87.7,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 70,
+   "ref_high": 99,
+   "loinc": "2345-7",
+   "critical": false
+  },
+  {
+   "test": "Calcium",
+   "value": 9.4,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 8.5,
+   "ref_high": 10.2,
+   "loinc": "17861-6",
+   "critical": false
+  },
+  {
+   "test": "AST",
+   "value": 34.2,
+   "unit": "U/L",
+   "flag": "",
+   "ref_low": 10,
+   "ref_high": 40,
+   "loinc": "1920-8",
+   "critical": false
+  },
+  {
+   "test": "ALT",
+   "value": 43.5,
+   "unit": "U/L",
+   "flag": "",
+   "ref_low": 7,
+   "ref_high": 56,
+   "loinc": "1742-6",
+   "critical": false
+  },
+  {
+   "test": "Albumin",
+   "value": 3.8,
+   "unit": "g/dL",
+   "flag": "",
+   "ref_low": 3.5,
+   "ref_high": 5.0,
+   "loinc": "1751-7",
+   "critical": false
+  },
+  {
+   "test": "CRP",
+   "value": 118.5,
+   "unit": "mg/L",
+   "flag": "H",
+   "ref_low": 0.0,
+   "ref_high": 10.0,
+   "loinc": "1988-5",
+   "critical": false
+  },
+  {
+   "test": "D-Dimer",
+   "value": 3.1,
+   "unit": "ug/mL FEU",
+   "flag": "H",
+   "ref_low": 0.0,
+   "ref_high": 0.5,
+   "loinc": "48065-7",
+   "critical": false
+  },
+  {
+   "test": "Ferritin",
+   "value": 699,
+   "unit": "ng/mL",
+   "flag": "H",
+   "ref_low": 24,
+   "ref_high": 336,
+   "loinc": "2276-4",
+   "critical": false
+  },
+  {
+   "test": "LDH",
+   "value": 400,
+   "unit": "U/L",
+   "flag": "H",
+   "ref_low": 140,
+   "ref_high": 280,
+   "loinc": "2532-0",
+   "critical": false
+  }
+ ],
+ "trend": {
+  "test": "CRP",
+  "dates": [
+   "2026-08-21",
+   "2026-08-22",
+   "2026-08-23",
+   "2026-08-24"
+  ],
+  "values": [
+   118.5,
+   96.5,
+   85.6,
+   52.4
+  ]
+ },
+ "doc_id": "P016_LAB",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

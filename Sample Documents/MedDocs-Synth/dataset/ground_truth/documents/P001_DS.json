@@ -1,0 +1,89 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P001",
+ "name_on_doc": "Miranda, Madeline J",
+ "dob": "1956-03-19",
+ "identifiers": {
+  "mrn": "RB5981233",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "admit_date": "2026-08-02",
+ "discharge_date": "2026-08-04",
+ "los_days": 2,
+ "attending": "Kevin Calhoun",
+ "consultant": null,
+ "principal_dx": {
+  "code": "R07.9",
+  "description": "Chest pain, unspecified"
+ },
+ "secondary_dx": [
+  {
+   "code": "I10",
+   "description": "Essential (primary) hypertension"
+  },
+  {
+   "code": "E11.9",
+   "description": "Type 2 diabetes mellitus without complications"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71046",
+   "description": "Radiologic exam chest 2 views"
+  },
+  {
+   "cpt": "93005",
+   "description": "Electrocardiogram, tracing"
+  },
+  {
+   "cpt": "84484",
+   "description": "Troponin, quantitative"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Aspirin",
+   "dose": "81 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Metformin",
+   "dose": "1000 mg",
+   "route": "PO",
+   "frequency": "twice daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Lisinopril",
+   "dose": "20 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Atorvastatin",
+   "dose": "40 mg",
+   "route": "PO",
+   "frequency": "nightly",
+   "duration": "ongoing"
+  }
+ ],
+ "discharge_labs": {
+  "Troponin I, hs": 9.9,
+  "BNP": 22,
+  "HbA1c": 8.3,
+  "Glucose": 108.7,
+  "WBC": 5.5
+ },
+ "pending_results": "None.",
+ "followup_pcp_date": "2026-08-09",
+ "banner_only_on_page_1": false,
+ "doc_id": "P001_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

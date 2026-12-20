@@ -1,0 +1,126 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P014",
+ "name_on_doc": "BROWN, GEORGE, T",
+ "dob": "1984-07-25",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "LMH541583067",
+  "group_no": "GRP73335",
+  "account_no": "15899457"
+ },
+ "payer": "Liberty Mutual Health (Synthetic)",
+ "insurance_type": "Group Health Plan",
+ "diagnosis_codes": [
+  "U07.1",
+  "J12.82",
+  "J96.01"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-05-28",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-29",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-30",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-31",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-01",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-02",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-03",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-06-04",
+   "pos": "21",
+   "cpt": "99239",
+   "description": "HOSPITAL DISCHARGE >30 MIN",
+   "dx_pointer": "AB",
+   "charge": 252.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 2
+  }
+ ],
+ "total_charge_per_form": [
+  1349.0,
+  416.0
+ ],
+ "rendering_provider": "Mitchell Ross",
+ "rendering_npi": "1216686927",
+ "facility": "St. Aurelia Community Hospital",
+ "facility_npi": "1922087451",
+ "tin": "04-2290175",
+ "hospitalization_from": "2026-05-28",
+ "hospitalization_to": "2026-06-04",
+ "doc_id": "P014_CMS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

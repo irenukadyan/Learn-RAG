@@ -1,0 +1,115 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P009",
+ "name_on_doc": "POWELL, REGINA, M",
+ "dob": "1986-01-27",
+ "sex": "F",
+ "identifiers": {
+  "member_id": "CCA946416937",
+  "group_no": "GRP76417",
+  "account_no": "37288009"
+ },
+ "payer": "Commonwealth Care Alliance (Synthetic)",
+ "insurance_type": "Medicaid",
+ "diagnosis_codes": [
+  "J18.9",
+  "J96.01",
+  "E86.0"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-09-23",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-09-24",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-09-25",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-09-26",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-09-27",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-09-28",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-09-29",
+   "pos": "21",
+   "cpt": "99239",
+   "description": "HOSPITAL DISCHARGE >30 MIN",
+   "dx_pointer": "AB",
+   "charge": 252.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 2
+  }
+ ],
+ "total_charge_per_form": [
+  1349.0,
+  252.0
+ ],
+ "rendering_provider": "Mitchell Ross",
+ "rendering_npi": "1216686927",
+ "facility": "Pinecrest University Hospital",
+ "facility_npi": "1467509212",
+ "tin": "04-1187720",
+ "hospitalization_from": "2026-09-23",
+ "hospitalization_to": "2026-09-29",
+ "doc_id": "P009_CMS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

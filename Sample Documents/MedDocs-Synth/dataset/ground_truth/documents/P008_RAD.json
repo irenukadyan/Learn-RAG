@@ -1,0 +1,37 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P008",
+ "name_on_doc": "WIGGINS, Lisa",
+ "dob": "2000-11-13",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "SA2672587",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "accession": "RAD44785794",
+ "exam": "XR CHEST 1 VIEW (AP PORTABLE)",
+ "cpt": "71045",
+ "exam_date": "2026-05-22",
+ "view": "AP",
+ "findings": "Focal airspace consolidation in the right lower lobe with air bronchograms. No pleural effusion. No pneumothorax. Cardiomediastinal silhouette within normal limits.",
+ "impression": [
+  "Right lower lobe consolidation compatible with lobar pneumonia in the appropriate clinical setting. Recommend follow-up radiograph in 6-8 weeks to document resolution."
+ ],
+ "radiologist": "Christine Coleman",
+ "image": {
+  "source_file": "streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day0.jpg",
+  "source_label": "Pneumonia/Bacterial/Streptococcus",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/streptococcus-pneumoniae-pneumonia-temporal-evolution-1",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax"
+ ],
+ "doc_id": "P008_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

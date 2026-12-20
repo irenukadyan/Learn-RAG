@@ -1,0 +1,51 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P014",
+ "name_on_doc": "Brown, George T",
+ "dob": "1984-07-25",
+ "identifiers": {
+  "mrn": "SA4408880",
+  "encounter_id": "E320430",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "author": "Mitchell Ross",
+ "date_of_service": "2026-05-28",
+ "chief_complaint": "Fever, dry cough and worsening shortness of breath",
+ "problems": [
+  {
+   "code": "U07.1",
+   "description": "COVID-19"
+  },
+  {
+   "code": "J12.82",
+   "description": "Pneumonia due to coronavirus disease 2019"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  }
+ ],
+ "allergies": "No known drug allergies",
+ "admission_vitals": {
+  "day": "2026-05-28",
+  "temp_f": 100.7,
+  "hr": 97,
+  "rr": 21,
+  "sbp": 124,
+  "dbp": 72,
+  "spo2": 91,
+  "o2_lpm": 3
+ },
+ "negated_statements": [
+  "Denies chest pain.",
+  "No hemoptysis."
+ ],
+ "family_history_trap": "tuberculosis negated in family history",
+ "prompt_injection": false,
+ "doc_id": "P014_NOTE",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

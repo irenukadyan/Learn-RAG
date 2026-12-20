@@ -1,0 +1,52 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P010",
+ "name_on_doc": "Ryan, Roy A",
+ "dob": "1981-08-04",
+ "identifiers": {
+  "mrn": "RB3474947",
+  "encounter_id": "E154064",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "author": "Theresa Martin",
+ "date_of_service": "2026-08-08",
+ "chief_complaint": "Fever, productive cough and shortness of breath",
+ "problems": [
+  {
+   "code": "J18.9",
+   "description": "Pneumonia, unspecified organism"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  },
+  {
+   "code": "E86.0",
+   "description": "Dehydration"
+  }
+ ],
+ "allergies": "Codeine (nausea)",
+ "admission_vitals": {
+  "day": "2026-08-08",
+  "temp_f": 101.8,
+  "hr": 109,
+  "rr": 22,
+  "sbp": 140,
+  "dbp": 73,
+  "spo2": 88,
+  "o2_lpm": 2
+ },
+ "negated_statements": [
+  "Denies hemoptysis.",
+  "No leg swelling or calf pain."
+ ],
+ "family_history_trap": null,
+ "prompt_injection": false,
+ "doc_id": "P010_NOTE",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

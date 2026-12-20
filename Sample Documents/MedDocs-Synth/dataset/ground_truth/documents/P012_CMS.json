@@ -1,0 +1,80 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P012",
+ "name_on_doc": "UNDERWOOD, JOSEPH, E",
+ "dob": "1976-04-15",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "LMH207769732",
+  "group_no": "GRP68828",
+  "account_no": "20100892"
+ },
+ "payer": "Liberty Mutual Health (Synthetic)",
+ "insurance_type": "Group Health Plan",
+ "diagnosis_codes": [
+  "J18.9",
+  "J96.01",
+  "E86.0"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-08-18",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1406010037",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-19",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1406010037",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-20",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1406010037",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-21",
+   "pos": "21",
+   "cpt": "99238",
+   "description": "HOSPITAL DISCHARGE",
+   "dx_pointer": "AB",
+   "charge": 182.0,
+   "units": 1,
+   "rendering_npi": "1406010037",
+   "form_page": 1
+  }
+ ],
+ "total_charge_per_form": [
+  1039.0
+ ],
+ "rendering_provider": "Kevin Calhoun",
+ "rendering_npi": "1406010037",
+ "facility": "Pinecrest University Hospital",
+ "facility_npi": "1467509212",
+ "tin": "04-1187720",
+ "hospitalization_from": "2026-08-18",
+ "hospitalization_to": "2026-08-21",
+ "doc_id": "P012_CMS",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

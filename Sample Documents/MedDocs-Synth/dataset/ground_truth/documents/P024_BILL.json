@@ -1,0 +1,671 @@
+{
+ "doc_type": "itemized_bill",
+ "patient_id": "P024",
+ "name_on_doc": "JOSE MILLER",
+ "name_has_typo": false,
+ "identifiers": {
+  "account_no": "50076526",
+  "member_id": "MCR899131875",
+  "facility": "Pinecrest University Hospital"
+ },
+ "statement_date": "2026-10-04",
+ "admit_date": "2026-08-21",
+ "discharge_date": "2026-09-02",
+ "payer": "Medicare Part B (Synthetic MAC)",
+ "total_charges": 48521.0,
+ "insurance_paid": 17862.9,
+ "contractual_adjustment": 29264.17,
+ "deductible": 500.0,
+ "coinsurance": 893.93,
+ "patient_balance": 1393.93,
+ "line_count": 80,
+ "lines": [
+  {
+   "date": "2026-08-21",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0270",
+   "code": "",
+   "desc": "MED/SURG SUPPLIES - NON STERILE",
+   "qty": 7,
+   "amount": 126.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0300",
+   "code": "85025",
+   "desc": "CBC W/AUTO DIFF",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0300",
+   "code": "83615",
+   "desc": "LACTATE DEHYDROGENASE",
+   "qty": 1,
+   "amount": 58.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0301",
+   "code": "80053",
+   "desc": "COMPREHEN METABOLIC PANEL",
+   "qty": 1,
+   "amount": 118.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0302",
+   "code": "86361",
+   "desc": "T CELL ABSOLUTE COUNT",
+   "qty": 1,
+   "amount": 210.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0324",
+   "code": "71046",
+   "desc": "RADIOLOGIC EXAM CHEST 2 VIEWS",
+   "qty": 1,
+   "amount": 488.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0450",
+   "code": "99285",
+   "desc": "EMERGENCY DEPT VISIT LEVEL 5",
+   "qty": 1,
+   "amount": 2875.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0306",
+   "code": "87281",
+   "desc": "PNEUMOCYSTIS CARINII ANTIGEN DETEC",
+   "qty": 1,
+   "amount": 118.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0360",
+   "code": "31624",
+   "desc": "BRONCHOSCOPY WITH BRONCHOALVEOLAR ",
+   "qty": 1,
+   "amount": 3890.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0370",
+   "code": "",
+   "desc": "ANESTHESIA - MODERATE SEDATION",
+   "qty": 1,
+   "amount": 640.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-22",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-23",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-23",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-23",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-23",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-23",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-23",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-24",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-24",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-24",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-24",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-24",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-24",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-25",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-25",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-25",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-25",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-25",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-25",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-26",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-26",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-26",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-26",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-26",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-26",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-27",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-27",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-27",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-27",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-27",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-27",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-28",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-28",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-28",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-28",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-28",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-28",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-29",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-29",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-29",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-29",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-29",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-29",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-30",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-30",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-30",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-30",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-30",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-30",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-08-31",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-31",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-08-31",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-08-31",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-31",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-31",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  },
+  {
+   "date": "2026-09-01",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-09-01",
+   "rev": "0250",
+   "code": "",
+   "desc": "PREDNISONE 20MG TAB",
+   "qty": 2,
+   "amount": 7.0
+  },
+  {
+   "date": "2026-09-01",
+   "rev": "0250",
+   "code": "",
+   "desc": "FLUCONAZOLE 200MG TAB",
+   "qty": 1,
+   "amount": 21.0
+  },
+  {
+   "date": "2026-09-01",
+   "rev": "0636",
+   "code": "J3490",
+   "desc": "SULFAMETHOXAZOLE-TMP INJ 80MG/16MG",
+   "qty": 12,
+   "amount": 216.0
+  }
+ ],
+ "doc_id": "P024_BILL",
+ "pages": 3,
+ "pages_with_patient_identifiers": [
+  1,
+  2,
+  3
+ ]
+}

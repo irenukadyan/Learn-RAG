@@ -1,0 +1,38 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P019",
+ "name_on_doc": "Stephen J. Silva",
+ "dob": "1971-01-19",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "RB6080282",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "accession": "RAD43848842",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-08-11",
+ "view": "PA",
+ "findings": "Patchy consolidation and nodular opacities in the left upper lobe with a suspected cavitary lucency. No pleural effusion. No pneumothorax.",
+ "impression": [
+  "Left upper lobe nodular consolidation with possible cavitation, highly suspicious for reactivation pulmonary tuberculosis. Airborne isolation recommended.",
+  "Findings communicated to Dr. Terry by telephone at 03:54."
+ ],
+ "radiologist": "Christine Coleman",
+ "image": {
+  "source_file": "000003-1.jpg",
+  "source_label": "Tuberculosis",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/12822",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax"
+ ],
+ "doc_id": "P019_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

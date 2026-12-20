@@ -1,0 +1,183 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P024",
+ "name_on_doc": "MILLER, JOSE, S",
+ "dob": "1951-10-08",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "MCR899131875",
+  "group_no": "GRP73483",
+  "account_no": "50076526"
+ },
+ "payer": "Medicare Part B (Synthetic MAC)",
+ "insurance_type": "Medicare",
+ "diagnosis_codes": [
+  "B59",
+  "B20",
+  "J96.01"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-08-21",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-22",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-23",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-24",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-25",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-26",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-27",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-08-28",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-08-29",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-08-30",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-08-31",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-09-01",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-09-02",
+   "pos": "21",
+   "cpt": "99239",
+   "description": "HOSPITAL DISCHARGE >30 MIN",
+   "dx_pointer": "AB",
+   "charge": 252.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 3
+  }
+ ],
+ "total_charge_per_form": [
+  1349.0,
+  984.0,
+  252.0
+ ],
+ "rendering_provider": "Jacob Terry",
+ "rendering_npi": "1940283603",
+ "facility": "Pinecrest University Hospital",
+ "facility_npi": "1467509212",
+ "tin": "04-1187720",
+ "hospitalization_from": "2026-08-21",
+ "hospitalization_to": "2026-09-02",
+ "doc_id": "P024_CMS",
+ "pages": 3,
+ "pages_with_patient_identifiers": [
+  1,
+  2,
+  3
+ ]
+}

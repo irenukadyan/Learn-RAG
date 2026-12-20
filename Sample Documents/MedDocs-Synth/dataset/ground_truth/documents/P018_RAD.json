@@ -1,0 +1,38 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P018",
+ "name_on_doc": "Garcia, Amanda K",
+ "dob": "2003-12-21",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "PU3808220",
+  "facility": "Pinecrest University Hospital"
+ },
+ "accession": "RAD77852569",
+ "exam": "XR CHEST 1 VIEW (AP PORTABLE)",
+ "cpt": "71045",
+ "exam_date": "2026-06-30",
+ "view": "AP",
+ "findings": "Patchy consolidation and nodular opacities in the right upper lobe with a suspected cavitary lucency. No pleural effusion. No pneumothorax.",
+ "impression": [
+  "Right upper lobe nodular consolidation with possible cavitation, highly suspicious for reactivation pulmonary tuberculosis. Airborne isolation recommended.",
+  "Findings communicated to Dr. Barnes by telephone at 05:58."
+ ],
+ "radiologist": "Natalie Chaney",
+ "image": {
+  "source_file": "000012.jpg",
+  "source_label": "Tuberculosis",
+  "license": "CC BY-NC-SA 4.0",
+  "source_url": "https://www.eurorad.org/case/10096",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax"
+ ],
+ "doc_id": "P018_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

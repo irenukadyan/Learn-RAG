@@ -1,0 +1,69 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P005",
+ "name_on_doc": "DORSEY, REBECCA, J",
+ "dob": "1987-04-25",
+ "sex": "F",
+ "identifiers": {
+  "member_id": "LMH783640643",
+  "group_no": "GRP26831",
+  "account_no": "87707825"
+ },
+ "payer": "Liberty Mutual Health (Synthetic)",
+ "insurance_type": "Group Health Plan",
+ "diagnosis_codes": [
+  "R07.9",
+  "I10",
+  "E11.9"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-08-20",
+   "pos": "21",
+   "cpt": "99222",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 310.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-21",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-22",
+   "pos": "21",
+   "cpt": "99238",
+   "description": "HOSPITAL DISCHARGE",
+   "dx_pointer": "AB",
+   "charge": 182.0,
+   "units": 1,
+   "rendering_npi": "1216686927",
+   "form_page": 1
+  }
+ ],
+ "total_charge_per_form": [
+  720.0
+ ],
+ "rendering_provider": "Mitchell Ross",
+ "rendering_npi": "1216686927",
+ "facility": "St. Aurelia Community Hospital",
+ "facility_npi": "1922087451",
+ "tin": "04-2290175",
+ "hospitalization_from": "2026-08-20",
+ "hospitalization_to": "2026-08-22",
+ "doc_id": "P005_CMS",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

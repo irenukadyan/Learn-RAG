@@ -1,0 +1,81 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P014",
+ "name_on_doc": "BROWN, George",
+ "dob": "1984-07-25",
+ "identifiers": {
+  "mrn": "SA4408880",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "admit_date": "2026-05-28",
+ "discharge_date": "2026-06-04",
+ "los_days": 7,
+ "attending": "Mitchell Ross",
+ "consultant": "Erik Singleton",
+ "principal_dx": {
+  "code": "U07.1",
+  "description": "COVID-19"
+ },
+ "secondary_dx": [
+  {
+   "code": "J12.82",
+   "description": "Pneumonia due to coronavirus disease 2019"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71045",
+   "description": "Radiologic exam chest single view"
+  },
+  {
+   "cpt": "87635",
+   "description": "SARS-CoV-2 amplified probe"
+  },
+  {
+   "cpt": "94760",
+   "description": "Pulse oximetry"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Dexamethasone",
+   "dose": "6 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "to complete 10 days"
+  },
+  {
+   "drug": "Acetaminophen",
+   "dose": "500 mg",
+   "route": "PO",
+   "frequency": "every 6 hours as needed",
+   "duration": "PRN"
+  },
+  {
+   "drug": "Benzonatate",
+   "dose": "100 mg",
+   "route": "PO",
+   "frequency": "three times daily as needed",
+   "duration": "7 days"
+  }
+ ],
+ "discharge_labs": {
+  "WBC": 8.2,
+  "Lymphocytes %": 21.3,
+  "Lymphocytes, Absolute": 2.0,
+  "CRP": 47.9,
+  "D-Dimer": 1.2
+ },
+ "pending_results": "None.",
+ "followup_pcp_date": "2026-06-10",
+ "banner_only_on_page_1": true,
+ "doc_id": "P014_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

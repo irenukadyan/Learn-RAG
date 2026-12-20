@@ -1,0 +1,89 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P006",
+ "name_on_doc": "White, Erik S",
+ "dob": "1957-11-20",
+ "identifiers": {
+  "mrn": "PU1463740",
+  "facility": "Pinecrest University Hospital"
+ },
+ "admit_date": "2026-09-18",
+ "discharge_date": "2026-09-19",
+ "los_days": 1,
+ "attending": "Denise Wilkinson",
+ "consultant": null,
+ "principal_dx": {
+  "code": "R07.9",
+  "description": "Chest pain, unspecified"
+ },
+ "secondary_dx": [
+  {
+   "code": "I10",
+   "description": "Essential (primary) hypertension"
+  },
+  {
+   "code": "E11.9",
+   "description": "Type 2 diabetes mellitus without complications"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71046",
+   "description": "Radiologic exam chest 2 views"
+  },
+  {
+   "cpt": "93005",
+   "description": "Electrocardiogram, tracing"
+  },
+  {
+   "cpt": "84484",
+   "description": "Troponin, quantitative"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Aspirin",
+   "dose": "81 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Metformin",
+   "dose": "1000 mg",
+   "route": "PO",
+   "frequency": "twice daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Lisinopril",
+   "dose": "20 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "ongoing"
+  },
+  {
+   "drug": "Atorvastatin",
+   "dose": "40 mg",
+   "route": "PO",
+   "frequency": "nightly",
+   "duration": "ongoing"
+  }
+ ],
+ "discharge_labs": {
+  "Troponin I, hs": 4.4,
+  "BNP": 38,
+  "HbA1c": 9.2,
+  "Glucose": 105.2,
+  "WBC": 8.6
+ },
+ "pending_results": "None.",
+ "followup_pcp_date": "2026-10-01",
+ "banner_only_on_page_1": false,
+ "doc_id": "P006_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

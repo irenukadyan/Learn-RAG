@@ -1,0 +1,37 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P011",
+ "name_on_doc": "NGUYEN, Kevin",
+ "dob": "1950-11-14",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "SA1220102",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "accession": "RAD85201674",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-06-22",
+ "view": "PA",
+ "findings": "Focal airspace consolidation in the right lower lobe with air bronchograms. No pleural effusion. No pneumothorax. Cardiomediastinal silhouette within normal limits.",
+ "impression": [
+  "Right lower lobe consolidation compatible with lobar pneumonia in the appropriate clinical setting. Recommend follow-up radiograph in 6-8 weeks to document resolution."
+ ],
+ "radiologist": "Christine Coleman",
+ "image": {
+  "source_file": "right-upper-lobe-pneumonia-9-PA.jpg",
+  "source_label": "Pneumonia/Bacterial/Streptococcus",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/right-upper-lobe-pneumonia-9",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax"
+ ],
+ "doc_id": "P011_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

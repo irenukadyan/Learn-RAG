@@ -1,0 +1,126 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P020",
+ "name_on_doc": "DAY, RYAN, D",
+ "dob": "1980-06-21",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "CCA598630275",
+  "group_no": "GRP72062",
+  "account_no": "50574895"
+ },
+ "payer": "Commonwealth Care Alliance (Synthetic)",
+ "insurance_type": "Medicaid",
+ "diagnosis_codes": [
+  "A15.0",
+  "R63.4",
+  "R04.2"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-05-26",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-27",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-28",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-29",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-30",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-05-31",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-01",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-06-02",
+   "pos": "21",
+   "cpt": "99239",
+   "description": "HOSPITAL DISCHARGE >30 MIN",
+   "dx_pointer": "AB",
+   "charge": 252.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 2
+  }
+ ],
+ "total_charge_per_form": [
+  1349.0,
+  416.0
+ ],
+ "rendering_provider": "Jackie Maddox",
+ "rendering_npi": "1828927784",
+ "facility": "St. Aurelia Community Hospital",
+ "facility_npi": "1922087451",
+ "tin": "04-2290175",
+ "hospitalization_from": "2026-05-26",
+ "hospitalization_to": "2026-06-02",
+ "doc_id": "P020_CMS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

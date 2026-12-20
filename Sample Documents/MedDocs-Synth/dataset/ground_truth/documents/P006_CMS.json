@@ -1,0 +1,58 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P006",
+ "name_on_doc": "WHITE, ERIK, S",
+ "dob": "1957-11-20",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "MCR880082096",
+  "group_no": "GRP69279",
+  "account_no": "18088493"
+ },
+ "payer": "Medicare Part B (Synthetic MAC)",
+ "insurance_type": "Medicare",
+ "diagnosis_codes": [
+  "R07.9",
+  "I10",
+  "E11.9"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-09-18",
+   "pos": "21",
+   "cpt": "99222",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 310.0,
+   "units": 1,
+   "rendering_npi": "1216538342",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-09-19",
+   "pos": "21",
+   "cpt": "99238",
+   "description": "HOSPITAL DISCHARGE",
+   "dx_pointer": "AB",
+   "charge": 182.0,
+   "units": 1,
+   "rendering_npi": "1216538342",
+   "form_page": 1
+  }
+ ],
+ "total_charge_per_form": [
+  492.0
+ ],
+ "rendering_provider": "Denise Wilkinson",
+ "rendering_npi": "1216538342",
+ "facility": "Pinecrest University Hospital",
+ "facility_npi": "1467509212",
+ "tin": "04-1187720",
+ "hospitalization_from": "2026-09-18",
+ "hospitalization_to": "2026-09-19",
+ "doc_id": "P006_CMS",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

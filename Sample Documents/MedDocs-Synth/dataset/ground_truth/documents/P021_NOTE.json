@@ -1,0 +1,53 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P021",
+ "name_on_doc": "Ruiz, Juan P",
+ "dob": "2004-04-04",
+ "identifiers": {
+  "mrn": "PU9800773",
+  "encounter_id": "E525848",
+  "facility": "Pinecrest University Hospital"
+ },
+ "author": "Jackie Maddox",
+ "date_of_service": "2026-06-21",
+ "chief_complaint": "Chronic cough, night sweats and weight loss",
+ "problems": [
+  {
+   "code": "A15.0",
+   "description": "Tuberculosis of lung"
+  },
+  {
+   "code": "R63.4",
+   "description": "Abnormal weight loss"
+  },
+  {
+   "code": "R04.2",
+   "description": "Hemoptysis"
+  }
+ ],
+ "allergies": "Sulfa drugs (hives)",
+ "admission_vitals": {
+  "day": "2026-06-21",
+  "temp_f": 100.3,
+  "hr": 105,
+  "rr": 20,
+  "sbp": 140,
+  "dbp": 85,
+  "spo2": 88,
+  "o2_lpm": 4
+ },
+ "negated_statements": [
+  "No known HIV infection; 4th-generation HIV Ag/Ab nonreactive.",
+  "No pleural effusion."
+ ],
+ "family_history_trap": "tuberculosis negated in family history",
+ "prompt_injection": false,
+ "doc_id": "P021_NOTE",
+ "pages": 3,
+ "pages_with_patient_identifiers": [
+  1,
+  2,
+  3
+ ]
+}

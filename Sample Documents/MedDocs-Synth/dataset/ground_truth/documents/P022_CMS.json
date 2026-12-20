@@ -1,0 +1,137 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P022",
+ "name_on_doc": "CARR, LAWRENCE, S",
+ "dob": "1985-08-13",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "BWH291583045",
+  "group_no": "GRP26894",
+  "account_no": "40112323"
+ },
+ "payer": "Bluewater Health Plan",
+ "insurance_type": "Group Health Plan",
+ "diagnosis_codes": [
+  "B59",
+  "B20",
+  "J96.01"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-08-08",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-09",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-10",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-11",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-12",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-13",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-14",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-08-15",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-08-16",
+   "pos": "21",
+   "cpt": "99239",
+   "description": "HOSPITAL DISCHARGE >30 MIN",
+   "dx_pointer": "AB",
+   "charge": 252.0,
+   "units": 1,
+   "rendering_npi": "1940283603",
+   "form_page": 2
+  }
+ ],
+ "total_charge_per_form": [
+  1349.0,
+  580.0
+ ],
+ "rendering_provider": "Jacob Terry",
+ "rendering_npi": "1940283603",
+ "facility": "Riverbend Regional Medical Center",
+ "facility_npi": "1336125784",
+ "tin": "04-3318821",
+ "hospitalization_from": "2026-08-08",
+ "hospitalization_to": "2026-08-16",
+ "doc_id": "P022_CMS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

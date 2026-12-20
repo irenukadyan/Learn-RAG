@@ -1,0 +1,173 @@
+{
+ "doc_type": "itemized_bill",
+ "patient_id": "P005",
+ "name_on_doc": "REBECCA DROSEY",
+ "name_has_typo": true,
+ "identifiers": {
+  "account_no": "87707825",
+  "member_id": "LMH783640643",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "statement_date": "2026-09-22",
+ "admit_date": "2026-08-20",
+ "discharge_date": "2026-08-22",
+ "payer": "Liberty Mutual Health (Synthetic)",
+ "total_charges": 5930.0,
+ "insurance_paid": 1987.6,
+ "contractual_adjustment": 2913.98,
+ "deductible": 1000.0,
+ "coinsurance": 28.42,
+ "patient_balance": 1028.42,
+ "line_count": 18,
+ "lines": [
+  {
+   "date": "2026-08-20",
+   "rev": "0250",
+   "code": "",
+   "desc": "ASPIRIN 81MG CHEW TAB",
+   "qty": 4,
+   "amount": 5.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0250",
+   "code": "",
+   "desc": "LISINOPRIL 20MG TAB",
+   "qty": 1,
+   "amount": 4.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0270",
+   "code": "",
+   "desc": "MED/SURG SUPPLIES - NON STERILE",
+   "qty": 6,
+   "amount": 108.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0300",
+   "code": "85025",
+   "desc": "CBC W/AUTO DIFF",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0300",
+   "code": "84484",
+   "desc": "TROPONIN QUANT",
+   "qty": 1,
+   "amount": 174.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0300",
+   "code": "83880",
+   "desc": "NATRIURETIC PEPTIDE",
+   "qty": 1,
+   "amount": 154.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0300",
+   "code": "83036",
+   "desc": "HEMOGLOBIN A1C",
+   "qty": 1,
+   "amount": 76.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0301",
+   "code": "80053",
+   "desc": "COMPREHEN METABOLIC PANEL",
+   "qty": 1,
+   "amount": 118.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0324",
+   "code": "71046",
+   "desc": "RADIOLOGIC EXAM CHEST 2 VIEWS",
+   "qty": 1,
+   "amount": 488.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0450",
+   "code": "99284",
+   "desc": "EMERGENCY DEPT VISIT LEVEL 4",
+   "qty": 1,
+   "amount": 1940.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0636",
+   "code": "J1815",
+   "desc": "INSULIN LISPRO PER 5 UNITS",
+   "qty": 2,
+   "amount": 38.0
+  },
+  {
+   "date": "2026-08-20",
+   "rev": "0762",
+   "code": "G0378",
+   "desc": "OBSERVATION SERVICE PER HR",
+   "qty": 12,
+   "amount": 1152.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0250",
+   "code": "",
+   "desc": "ASPIRIN 81MG CHEW TAB",
+   "qty": 4,
+   "amount": 5.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0250",
+   "code": "",
+   "desc": "LISINOPRIL 20MG TAB",
+   "qty": 1,
+   "amount": 4.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0301",
+   "code": "84484",
+   "desc": "TROPONIN, QUANTITATIVE",
+   "qty": 1,
+   "amount": 174.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0636",
+   "code": "J1815",
+   "desc": "INSULIN LISPRO PER 5 UNITS",
+   "qty": 2,
+   "amount": 38.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0730",
+   "code": "93005",
+   "desc": "ELECTROCARDIOGRAM, TRACING",
+   "qty": 1,
+   "amount": 236.0
+  },
+  {
+   "date": "2026-08-21",
+   "rev": "0762",
+   "code": "G0378",
+   "desc": "OBSERVATION SERVICE PER HR",
+   "qty": 12,
+   "amount": 1152.0
+  }
+ ],
+ "doc_id": "P005_BILL",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

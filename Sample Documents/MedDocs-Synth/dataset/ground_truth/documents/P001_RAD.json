@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P001",
+ "name_on_doc": "Madeline J. Miranda",
+ "dob": "1956-03-19",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "RB5981233",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "accession": "RAD59081935",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-08-02",
+ "view": "PA",
+ "findings": "The lungs are clear. No focal consolidation, pleural effusion or pneumothorax. Cardiomediastinal silhouette is within normal limits. Osseous structures are intact.",
+ "impression": [
+  "No acute cardiopulmonary abnormality."
+ ],
+ "radiologist": "Christine Coleman",
+ "image": {
+  "source_file": "covid-19-pneumonia-58-prior.jpg",
+  "source_label": "No Finding",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-58?lang=us",
+  "doi": ""
+ },
+ "negated_findings": [
+  "focal consolidation"
+ ],
+ "doc_id": "P001_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

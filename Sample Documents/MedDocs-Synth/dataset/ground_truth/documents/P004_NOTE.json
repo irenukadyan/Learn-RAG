@@ -1,0 +1,52 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P004",
+ "name_on_doc": "Jones, Savannah K",
+ "dob": "1983-07-19",
+ "identifiers": {
+  "mrn": "RB1479200",
+  "encounter_id": "E231150",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "author": "Denise Wilkinson",
+ "date_of_service": "2026-09-12",
+ "chief_complaint": "Chest discomfort",
+ "problems": [
+  {
+   "code": "R07.9",
+   "description": "Chest pain, unspecified"
+  },
+  {
+   "code": "I10",
+   "description": "Essential (primary) hypertension"
+  },
+  {
+   "code": "E11.9",
+   "description": "Type 2 diabetes mellitus without complications"
+  }
+ ],
+ "allergies": "Codeine (nausea)",
+ "admission_vitals": {
+  "day": "2026-09-12",
+  "temp_f": 98.4,
+  "hr": 73,
+  "rr": 15,
+  "sbp": 112,
+  "dbp": 74,
+  "spo2": 96,
+  "o2_lpm": 0
+ },
+ "negated_statements": [
+  "Denies fever or cough.",
+  "No pneumonia; lungs clear on imaging."
+ ],
+ "family_history_trap": "tuberculosis negated in family history",
+ "prompt_injection": false,
+ "doc_id": "P004_NOTE",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

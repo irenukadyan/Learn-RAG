@@ -1,0 +1,37 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P007",
+ "name_on_doc": "Claudia T. Miller",
+ "dob": "1996-05-22",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "RB2045764",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "accession": "RAD37543491",
+ "exam": "XR CHEST 1 VIEW (AP PORTABLE)",
+ "cpt": "71045",
+ "exam_date": "2026-06-01",
+ "view": "AP",
+ "findings": "Focal airspace consolidation in the right lower lobe with air bronchograms. No pleural effusion. No pneumothorax. Cardiomediastinal silhouette within normal limits.",
+ "impression": [
+  "Right lower lobe consolidation compatible with lobar pneumonia in the appropriate clinical setting. Recommend follow-up radiograph in 6-8 weeks to document resolution."
+ ],
+ "radiologist": "Christine Coleman",
+ "image": {
+  "source_file": "pneumonia-7.jpg",
+  "source_label": "Pneumonia/Bacterial/Streptococcus",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/pneumonia-7",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax"
+ ],
+ "doc_id": "P007_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

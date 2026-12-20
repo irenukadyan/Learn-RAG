@@ -1,0 +1,137 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P021",
+ "name_on_doc": "RUIZ, JUAN, P",
+ "dob": "2004-04-04",
+ "sex": "M",
+ "identifiers": {
+  "member_id": "BWH663098945",
+  "group_no": "GRP12207",
+  "account_no": "46005292"
+ },
+ "payer": "Bluewater Health Plan",
+ "insurance_type": "Group Health Plan",
+ "diagnosis_codes": [
+  "A15.0",
+  "R63.4",
+  "R04.2"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-06-21",
+   "pos": "21",
+   "cpt": "99223",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 465.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-22",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-23",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-24",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-25",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-26",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-27",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-06-28",
+   "pos": "21",
+   "cpt": "99232",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 164.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 2
+  },
+  {
+   "dos": "2026-06-29",
+   "pos": "21",
+   "cpt": "99239",
+   "description": "HOSPITAL DISCHARGE >30 MIN",
+   "dx_pointer": "AB",
+   "charge": 252.0,
+   "units": 1,
+   "rendering_npi": "1828927784",
+   "form_page": 2
+  }
+ ],
+ "total_charge_per_form": [
+  1349.0,
+  580.0
+ ],
+ "rendering_provider": "Jackie Maddox",
+ "rendering_npi": "1828927784",
+ "facility": "Pinecrest University Hospital",
+ "facility_npi": "1467509212",
+ "tin": "04-1187720",
+ "hospitalization_from": "2026-06-21",
+ "hospitalization_to": "2026-06-29",
+ "doc_id": "P021_CMS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

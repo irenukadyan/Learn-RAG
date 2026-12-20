@@ -1,0 +1,82 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P010",
+ "name_on_doc": "Ryan, Roy A",
+ "dob": "1981-08-04",
+ "identifiers": {
+  "mrn": "RB3474947",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "admit_date": "2026-08-08",
+ "discharge_date": "2026-08-14",
+ "los_days": 6,
+ "attending": "Theresa Martin",
+ "consultant": null,
+ "principal_dx": {
+  "code": "J18.9",
+  "description": "Pneumonia, unspecified organism"
+ },
+ "secondary_dx": [
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  },
+  {
+   "code": "E86.0",
+   "description": "Dehydration"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71046",
+   "description": "Radiologic exam chest 2 views"
+  },
+  {
+   "cpt": "87040",
+   "description": "Blood culture, bacterial"
+  },
+  {
+   "cpt": "87070",
+   "description": "Sputum culture"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Amoxicillin-clavulanate",
+   "dose": "875-125 mg",
+   "route": "PO",
+   "frequency": "twice daily",
+   "duration": "5 days"
+  },
+  {
+   "drug": "Azithromycin",
+   "dose": "250 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "2 days"
+  },
+  {
+   "drug": "Acetaminophen",
+   "dose": "500 mg",
+   "route": "PO",
+   "frequency": "every 6 hours as needed",
+   "duration": "PRN"
+  }
+ ],
+ "discharge_labs": {
+  "WBC": 11.7,
+  "Neutrophils %": 68.9,
+  "CRP": 66.0,
+  "Procalcitonin": 1.0,
+  "Lactate": 1.9
+ },
+ "pending_results": "Final blood culture results (no growth to date).",
+ "followup_pcp_date": "2026-08-21",
+ "banner_only_on_page_1": false,
+ "doc_id": "P010_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

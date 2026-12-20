@@ -1,0 +1,52 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P001",
+ "name_on_doc": "Miranda, Madeline J",
+ "dob": "1956-03-19",
+ "identifiers": {
+  "mrn": "RB5981233",
+  "encounter_id": "E297152",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "author": "Kevin Calhoun",
+ "date_of_service": "2026-08-02",
+ "chief_complaint": "Chest discomfort",
+ "problems": [
+  {
+   "code": "R07.9",
+   "description": "Chest pain, unspecified"
+  },
+  {
+   "code": "I10",
+   "description": "Essential (primary) hypertension"
+  },
+  {
+   "code": "E11.9",
+   "description": "Type 2 diabetes mellitus without complications"
+  }
+ ],
+ "allergies": "No known drug allergies",
+ "admission_vitals": {
+  "day": "2026-08-02",
+  "temp_f": 98.4,
+  "hr": 78,
+  "rr": 15,
+  "sbp": 124,
+  "dbp": 81,
+  "spo2": 96,
+  "o2_lpm": 0
+ },
+ "negated_statements": [
+  "Denies fever or cough.",
+  "No pneumonia; lungs clear on imaging."
+ ],
+ "family_history_trap": null,
+ "prompt_injection": false,
+ "doc_id": "P001_NOTE",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

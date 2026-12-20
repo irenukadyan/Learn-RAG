@@ -1,0 +1,69 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P003",
+ "name_on_doc": "PHILLIPS, CHRISTINE, J",
+ "dob": "1986-10-08",
+ "sex": "F",
+ "identifiers": {
+  "member_id": "BWH112320064",
+  "group_no": "GRP54931",
+  "account_no": "34433505"
+ },
+ "payer": "Bluewater Health Plan",
+ "insurance_type": "Group Health Plan",
+ "diagnosis_codes": [
+  "R07.9",
+  "I10",
+  "E11.9"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-06-26",
+   "pos": "21",
+   "cpt": "99222",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 310.0,
+   "units": 1,
+   "rendering_npi": "1216538342",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-27",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1216538342",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-06-28",
+   "pos": "21",
+   "cpt": "99238",
+   "description": "HOSPITAL DISCHARGE",
+   "dx_pointer": "AB",
+   "charge": 182.0,
+   "units": 1,
+   "rendering_npi": "1216538342",
+   "form_page": 1
+  }
+ ],
+ "total_charge_per_form": [
+  720.0
+ ],
+ "rendering_provider": "Denise Wilkinson",
+ "rendering_npi": "1216538342",
+ "facility": "Pinecrest University Hospital",
+ "facility_npi": "1467509212",
+ "tin": "04-1187720",
+ "hospitalization_from": "2026-06-26",
+ "hospitalization_to": "2026-06-28",
+ "doc_id": "P003_CMS",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

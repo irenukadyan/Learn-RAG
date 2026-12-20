@@ -1,0 +1,382 @@
+{
+ "doc_type": "itemized_bill",
+ "patient_id": "P010",
+ "name_on_doc": "ROY RYAN",
+ "name_has_typo": false,
+ "identifiers": {
+  "account_no": "40328284",
+  "member_id": "BWH940244011",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "statement_date": "2026-09-30",
+ "admit_date": "2026-08-08",
+ "discharge_date": "2026-08-14",
+ "payer": "Bluewater Health Plan",
+ "total_charges": 24298.0,
+ "insurance_paid": 7284.98,
+ "contractual_adjustment": 15605.54,
+ "deductible": 500.0,
+ "coinsurance": 907.48,
+ "patient_balance": 1407.48,
+ "line_count": 44,
+ "lines": [
+  {
+   "date": "2026-08-08",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0270",
+   "code": "",
+   "desc": "MED/SURG SUPPLIES - NON STERILE",
+   "qty": 4,
+   "amount": 72.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0300",
+   "code": "85025",
+   "desc": "CBC W/AUTO DIFF",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0300",
+   "code": "86140",
+   "desc": "C-REACTIVE PROTEIN",
+   "qty": 1,
+   "amount": 52.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0300",
+   "code": "84145",
+   "desc": "PROCALCITONIN",
+   "qty": 1,
+   "amount": 168.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0300",
+   "code": "83605",
+   "desc": "LACTIC ACID",
+   "qty": 1,
+   "amount": 71.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0301",
+   "code": "80053",
+   "desc": "COMPREHEN METABOLIC PANEL",
+   "qty": 1,
+   "amount": 118.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0324",
+   "code": "71046",
+   "desc": "RADIOLOGIC EXAM CHEST 2 VIEWS",
+   "qty": 1,
+   "amount": 488.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0450",
+   "code": "99285",
+   "desc": "EMERGENCY DEPT VISIT LEVEL 5",
+   "qty": 1,
+   "amount": 2875.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0636",
+   "code": "J0696",
+   "desc": "CEFTRIAXONE SODIUM INJ 250MG",
+   "qty": 4,
+   "amount": 154.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0636",
+   "code": "J0456",
+   "desc": "AZITHROMYCIN INJ 500MG",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-08",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0306",
+   "code": "87040",
+   "desc": "BLOOD CULTURE, BACTERIAL",
+   "qty": 1,
+   "amount": 96.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0306",
+   "code": "87070",
+   "desc": "SPUTUM CULTURE",
+   "qty": 1,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0636",
+   "code": "J0696",
+   "desc": "CEFTRIAXONE SODIUM INJ 250MG",
+   "qty": 4,
+   "amount": 154.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0636",
+   "code": "J0456",
+   "desc": "AZITHROMYCIN INJ 500MG",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-09",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-08-10",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-10",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-10",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-10",
+   "rev": "0636",
+   "code": "J0696",
+   "desc": "CEFTRIAXONE SODIUM INJ 250MG",
+   "qty": 4,
+   "amount": 154.0
+  },
+  {
+   "date": "2026-08-10",
+   "rev": "0636",
+   "code": "J0456",
+   "desc": "AZITHROMYCIN INJ 500MG",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-10",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-08-11",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-11",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-11",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-11",
+   "rev": "0636",
+   "code": "J0696",
+   "desc": "CEFTRIAXONE SODIUM INJ 250MG",
+   "qty": 4,
+   "amount": 154.0
+  },
+  {
+   "date": "2026-08-11",
+   "rev": "0636",
+   "code": "J0456",
+   "desc": "AZITHROMYCIN INJ 500MG",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-11",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-08-12",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-12",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-08-12",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-08-12",
+   "rev": "0636",
+   "code": "J0696",
+   "desc": "CEFTRIAXONE SODIUM INJ 250MG",
+   "qty": 4,
+   "amount": 154.0
+  },
+  {
+   "date": "2026-08-12",
+   "rev": "0636",
+   "code": "J0456",
+   "desc": "AZITHROMYCIN INJ 500MG",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-12",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-08-13",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-08-13",
+   "rev": "0636",
+   "code": "J0696",
+   "desc": "CEFTRIAXONE SODIUM INJ 250MG",
+   "qty": 4,
+   "amount": 154.0
+  },
+  {
+   "date": "2026-08-13",
+   "rev": "0636",
+   "code": "J0456",
+   "desc": "AZITHROMYCIN INJ 500MG",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-08-13",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  }
+ ],
+ "doc_id": "P010_BILL",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P022",
+ "name_on_doc": "Carr, Lawrence S",
+ "dob": "1985-08-13",
+ "identifiers": {
+  "mrn": "RB3651167",
+  "encounter_id": "E650131",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "author": "Jacob Terry",
+ "date_of_service": "2026-08-08",
+ "chief_complaint": "Progressive dyspnea and dry cough",
+ "problems": [
+  {
+   "code": "B59",
+   "description": "Pneumocystosis"
+  },
+  {
+   "code": "B20",
+   "description": "Human immunodeficiency virus [HIV] disease"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  }
+ ],
+ "allergies": "No known drug allergies",
+ "admission_vitals": {
+  "day": "2026-08-08",
+  "temp_f": 100.4,
+  "hr": 104,
+  "rr": 22,
+  "sbp": 125,
+  "dbp": 84,
+  "spo2": 91,
+  "o2_lpm": 3
+ },
+ "negated_statements": [
+  "No pleural effusion.",
+  "No focal consolidation."
+ ],
+ "family_history_trap": "tuberculosis negated in family history",
+ "prompt_injection": false,
+ "doc_id": "P022_NOTE",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

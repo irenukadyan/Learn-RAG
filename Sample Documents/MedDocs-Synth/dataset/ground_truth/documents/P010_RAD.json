@@ -1,0 +1,37 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P010",
+ "name_on_doc": "Roy A. Ryan",
+ "dob": "1981-08-04",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "RB3474947",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "accession": "RAD88710264",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-08-08",
+ "view": "PA",
+ "findings": "Focal airspace consolidation in the left lower lobe with air bronchograms. No pleural effusion. No pneumothorax. Cardiomediastinal silhouette within normal limits.",
+ "impression": [
+  "Left lower lobe consolidation compatible with lobar pneumonia in the appropriate clinical setting. Recommend follow-up radiograph in 6-8 weeks to document resolution."
+ ],
+ "radiologist": "Isaiah Burns",
+ "image": {
+  "source_file": "parapneumonic-effusion-1-PA.png",
+  "source_label": "Pneumonia/Bacterial/Streptococcus",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/parapneumonic-effusion-1",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pleural effusion",
+  "pneumothorax"
+ ],
+ "doc_id": "P010_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

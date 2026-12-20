@@ -1,0 +1,390 @@
+{
+ "doc_type": "itemized_bill",
+ "patient_id": "P017",
+ "name_on_doc": "DENISE GARCIA",
+ "name_has_typo": false,
+ "identifiers": {
+  "account_no": "62909486",
+  "member_id": "MCR342144513",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "statement_date": "2026-09-04",
+ "admit_date": "2026-07-26",
+ "discharge_date": "2026-08-01",
+ "payer": "Medicare Part B (Synthetic MAC)",
+ "total_charges": 27268.8,
+ "insurance_paid": 10553.12,
+ "contractual_adjustment": 15343.61,
+ "deductible": 1000.0,
+ "coinsurance": 372.07,
+ "patient_balance": 1372.07,
+ "line_count": 45,
+ "lines": [
+  {
+   "date": "2026-07-26",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0270",
+   "code": "",
+   "desc": "MED/SURG SUPPLIES - NON STERILE",
+   "qty": 6,
+   "amount": 108.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0300",
+   "code": "85025",
+   "desc": "CBC W/AUTO DIFF",
+   "qty": 1,
+   "amount": 64.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0300",
+   "code": "86140",
+   "desc": "C-REACTIVE PROTEIN",
+   "qty": 1,
+   "amount": 52.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0300",
+   "code": "85379",
+   "desc": "D-DIMER QUANT",
+   "qty": 1,
+   "amount": 142.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0300",
+   "code": "82728",
+   "desc": "FERRITIN",
+   "qty": 1,
+   "amount": 92.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0300",
+   "code": "83615",
+   "desc": "LACTATE DEHYDROGENASE",
+   "qty": 1,
+   "amount": 58.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0301",
+   "code": "80053",
+   "desc": "COMPREHEN METABOLIC PANEL",
+   "qty": 1,
+   "amount": 118.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0324",
+   "code": "71045",
+   "desc": "RADIOLOGIC EXAM CHEST SINGLE VIEW",
+   "qty": 1,
+   "amount": 412.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0450",
+   "code": "99285",
+   "desc": "EMERGENCY DEPT VISIT LEVEL 5",
+   "qty": 1,
+   "amount": 2875.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0636",
+   "code": "J1100",
+   "desc": "DEXAMETHASONE SOD PHOS 1MG",
+   "qty": 6,
+   "amount": 28.8
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0636",
+   "code": "J0248",
+   "desc": "REMDESIVIR INJ 1MG",
+   "qty": 100,
+   "amount": 675.0
+  },
+  {
+   "date": "2026-07-26",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0306",
+   "code": "87635",
+   "desc": "SARS-COV-2 AMPLIFIED PROBE",
+   "qty": 1,
+   "amount": 185.0
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0636",
+   "code": "J1100",
+   "desc": "DEXAMETHASONE SOD PHOS 1MG",
+   "qty": 6,
+   "amount": 28.8
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0636",
+   "code": "J0248",
+   "desc": "REMDESIVIR INJ 1MG",
+   "qty": 100,
+   "amount": 675.0
+  },
+  {
+   "date": "2026-07-27",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-07-28",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-07-28",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-28",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-28",
+   "rev": "0636",
+   "code": "J1100",
+   "desc": "DEXAMETHASONE SOD PHOS 1MG",
+   "qty": 6,
+   "amount": 28.8
+  },
+  {
+   "date": "2026-07-28",
+   "rev": "0636",
+   "code": "J0248",
+   "desc": "REMDESIVIR INJ 1MG",
+   "qty": 100,
+   "amount": 675.0
+  },
+  {
+   "date": "2026-07-28",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-07-29",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-07-29",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-29",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-29",
+   "rev": "0636",
+   "code": "J1100",
+   "desc": "DEXAMETHASONE SOD PHOS 1MG",
+   "qty": 6,
+   "amount": 28.8
+  },
+  {
+   "date": "2026-07-29",
+   "rev": "0636",
+   "code": "J0248",
+   "desc": "REMDESIVIR INJ 1MG",
+   "qty": 100,
+   "amount": 675.0
+  },
+  {
+   "date": "2026-07-29",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-07-30",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-07-30",
+   "rev": "0410",
+   "code": "94640",
+   "desc": "AEROSOL/NEB TREATMENT",
+   "qty": 2,
+   "amount": 224.0
+  },
+  {
+   "date": "2026-07-30",
+   "rev": "0412",
+   "code": "94760",
+   "desc": "PULSE OXIMETRY SINGLE",
+   "qty": 1,
+   "amount": 42.0
+  },
+  {
+   "date": "2026-07-30",
+   "rev": "0636",
+   "code": "J1100",
+   "desc": "DEXAMETHASONE SOD PHOS 1MG",
+   "qty": 6,
+   "amount": 28.8
+  },
+  {
+   "date": "2026-07-30",
+   "rev": "0636",
+   "code": "J0248",
+   "desc": "REMDESIVIR INJ 1MG",
+   "qty": 100,
+   "amount": 675.0
+  },
+  {
+   "date": "2026-07-30",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  },
+  {
+   "date": "2026-07-31",
+   "rev": "0120",
+   "code": "",
+   "desc": "R&B SEMI-PRIVATE MED/SURG",
+   "qty": 1,
+   "amount": 2840.0
+  },
+  {
+   "date": "2026-07-31",
+   "rev": "0636",
+   "code": "J1100",
+   "desc": "DEXAMETHASONE SOD PHOS 1MG",
+   "qty": 6,
+   "amount": 28.8
+  },
+  {
+   "date": "2026-07-31",
+   "rev": "0636",
+   "code": "J0248",
+   "desc": "REMDESIVIR INJ 1MG",
+   "qty": 100,
+   "amount": 675.0
+  },
+  {
+   "date": "2026-07-31",
+   "rev": "0636",
+   "code": "J1650",
+   "desc": "ENOXAPARIN INJ 10MG",
+   "qty": 4,
+   "amount": 88.0
+  }
+ ],
+ "doc_id": "P017_BILL",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

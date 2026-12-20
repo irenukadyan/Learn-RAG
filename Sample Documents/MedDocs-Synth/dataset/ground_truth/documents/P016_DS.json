@@ -1,0 +1,82 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P016",
+ "name_on_doc": "Rogers, Eric B",
+ "dob": "1956-04-05",
+ "identifiers": {
+  "mrn": "RB8231891",
+  "facility": "Riverbend Regional Medical Center"
+ },
+ "admit_date": "2026-08-21",
+ "discharge_date": "2026-08-25",
+ "los_days": 4,
+ "attending": "Mitchell Ross",
+ "consultant": "Erik Singleton",
+ "principal_dx": {
+  "code": "U07.1",
+  "description": "COVID-19"
+ },
+ "secondary_dx": [
+  {
+   "code": "J12.82",
+   "description": "Pneumonia due to coronavirus disease 2019"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71045",
+   "description": "Radiologic exam chest single view"
+  },
+  {
+   "cpt": "87635",
+   "description": "SARS-CoV-2 amplified probe"
+  },
+  {
+   "cpt": "94760",
+   "description": "Pulse oximetry"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Dexamethasone",
+   "dose": "6 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "to complete 10 days"
+  },
+  {
+   "drug": "Acetaminophen",
+   "dose": "500 mg",
+   "route": "PO",
+   "frequency": "every 6 hours as needed",
+   "duration": "PRN"
+  },
+  {
+   "drug": "Benzonatate",
+   "dose": "100 mg",
+   "route": "PO",
+   "frequency": "three times daily as needed",
+   "duration": "7 days"
+  }
+ ],
+ "discharge_labs": {
+  "WBC": 8.7,
+  "Lymphocytes %": 22.8,
+  "Lymphocytes, Absolute": 1.9,
+  "CRP": 56.1,
+  "D-Dimer": 1.5
+ },
+ "pending_results": "None.",
+ "followup_pcp_date": "2026-09-07",
+ "banner_only_on_page_1": false,
+ "doc_id": "P016_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

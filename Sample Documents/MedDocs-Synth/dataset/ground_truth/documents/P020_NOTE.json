@@ -1,0 +1,51 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P020",
+ "name_on_doc": "Day, Ryan D",
+ "dob": "1980-06-21",
+ "identifiers": {
+  "mrn": "SA6696936",
+  "encounter_id": "E506884",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "author": "Jackie Maddox",
+ "date_of_service": "2026-05-26",
+ "chief_complaint": "Chronic cough, night sweats and weight loss",
+ "problems": [
+  {
+   "code": "A15.0",
+   "description": "Tuberculosis of lung"
+  },
+  {
+   "code": "R63.4",
+   "description": "Abnormal weight loss"
+  },
+  {
+   "code": "R04.2",
+   "description": "Hemoptysis"
+  }
+ ],
+ "allergies": "Codeine (nausea)",
+ "admission_vitals": {
+  "day": "2026-05-26",
+  "temp_f": 100.9,
+  "hr": 100,
+  "rr": 20,
+  "sbp": 119,
+  "dbp": 68,
+  "spo2": 92,
+  "o2_lpm": 6
+ },
+ "negated_statements": [
+  "No known HIV infection; 4th-generation HIV Ag/Ab nonreactive.",
+  "No pleural effusion."
+ ],
+ "family_history_trap": "lung cancer (maternal uncle), not the patient",
+ "prompt_injection": false,
+ "doc_id": "P020_NOTE",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

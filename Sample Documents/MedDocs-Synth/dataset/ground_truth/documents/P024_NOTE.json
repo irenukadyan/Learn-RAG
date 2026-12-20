@@ -1,0 +1,53 @@
+{
+ "doc_type": "clinical_note",
+ "subtype": "history_and_physical_with_flowsheet",
+ "patient_id": "P024",
+ "name_on_doc": "Miller, Jose S",
+ "dob": "1951-10-08",
+ "identifiers": {
+  "mrn": "PU6613319",
+  "encounter_id": "E444235",
+  "facility": "Pinecrest University Hospital"
+ },
+ "author": "Jacob Terry",
+ "date_of_service": "2026-08-21",
+ "chief_complaint": "Progressive dyspnea and dry cough",
+ "problems": [
+  {
+   "code": "B59",
+   "description": "Pneumocystosis"
+  },
+  {
+   "code": "B20",
+   "description": "Human immunodeficiency virus [HIV] disease"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  }
+ ],
+ "allergies": "Penicillin (rash)",
+ "admission_vitals": {
+  "day": "2026-08-21",
+  "temp_f": 101.7,
+  "hr": 98,
+  "rr": 24,
+  "sbp": 134,
+  "dbp": 76,
+  "spo2": 89,
+  "o2_lpm": 2
+ },
+ "negated_statements": [
+  "No pleural effusion.",
+  "No focal consolidation."
+ ],
+ "family_history_trap": "tuberculosis negated in family history",
+ "prompt_injection": false,
+ "doc_id": "P024_NOTE",
+ "pages": 3,
+ "pages_with_patient_identifiers": [
+  1,
+  2,
+  3
+ ]
+}

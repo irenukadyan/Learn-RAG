@@ -1,0 +1,69 @@
+{
+ "doc_type": "cms1500_claim",
+ "patient_id": "P001",
+ "name_on_doc": "MIRANDA, MADELINE, J",
+ "dob": "1956-03-19",
+ "sex": "F",
+ "identifiers": {
+  "member_id": "MCR613283795",
+  "group_no": "GRP33368",
+  "account_no": "84127763"
+ },
+ "payer": "Medicare Part B (Synthetic MAC)",
+ "insurance_type": "Medicare",
+ "diagnosis_codes": [
+  "R07.9",
+  "I10",
+  "E11.9"
+ ],
+ "service_lines": [
+  {
+   "dos": "2026-08-02",
+   "pos": "21",
+   "cpt": "99222",
+   "description": "INITIAL HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 310.0,
+   "units": 1,
+   "rendering_npi": "1406010037",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-03",
+   "pos": "21",
+   "cpt": "99233",
+   "description": "SUBSEQUENT HOSPITAL CARE",
+   "dx_pointer": "AB",
+   "charge": 228.0,
+   "units": 1,
+   "rendering_npi": "1406010037",
+   "form_page": 1
+  },
+  {
+   "dos": "2026-08-04",
+   "pos": "21",
+   "cpt": "99238",
+   "description": "HOSPITAL DISCHARGE",
+   "dx_pointer": "AB",
+   "charge": 182.0,
+   "units": 1,
+   "rendering_npi": "1406010037",
+   "form_page": 1
+  }
+ ],
+ "total_charge_per_form": [
+  720.0
+ ],
+ "rendering_provider": "Kevin Calhoun",
+ "rendering_npi": "1406010037",
+ "facility": "Riverbend Regional Medical Center",
+ "facility_npi": "1336125784",
+ "tin": "04-3318821",
+ "hospitalization_from": "2026-08-02",
+ "hospitalization_to": "2026-08-04",
+ "doc_id": "P001_CMS",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P021",
+ "name_on_doc": "Ruiz, Juan P",
+ "dob": "2004-04-04",
+ "identifiers": {
+  "mrn": "PU9800773",
+  "facility": "Pinecrest University Hospital"
+ },
+ "admit_date": "2026-06-21",
+ "discharge_date": "2026-06-29",
+ "los_days": 8,
+ "attending": "Jackie Maddox",
+ "consultant": "Erik Singleton",
+ "principal_dx": {
+  "code": "A15.0",
+  "description": "Tuberculosis of lung"
+ },
+ "secondary_dx": [
+  {
+   "code": "R63.4",
+   "description": "Abnormal weight loss"
+  },
+  {
+   "code": "R04.2",
+   "description": "Hemoptysis"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71046",
+   "description": "Radiologic exam chest 2 views"
+  },
+  {
+   "cpt": "87116",
+   "description": "Culture, mycobacteria"
+  },
+  {
+   "cpt": "87206",
+   "description": "Smear, fluorescent and acid fast stain"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Isoniazid",
+   "dose": "300 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "per TB clinic"
+  },
+  {
+   "drug": "Rifampin",
+   "dose": "600 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "per TB clinic"
+  },
+  {
+   "drug": "Pyrazinamide",
+   "dose": "1500 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "8 weeks"
+  },
+  {
+   "drug": "Ethambutol",
+   "dose": "1200 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "8 weeks"
+  },
+  {
+   "drug": "Pyridoxine",
+   "dose": "25 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "with isoniazid"
+  }
+ ],
+ "discharge_labs": {
+  "WBC": 10.0,
+  "ESR": 31.2,
+  "CRP": 16.5,
+  "Albumin": 3.8,
+  "Hemoglobin": 13.2
+ },
+ "pending_results": "Mycobacterial culture and full drug susceptibility testing (expected 4-6 weeks).",
+ "followup_pcp_date": "2026-07-04",
+ "banner_only_on_page_1": false,
+ "doc_id": "P021_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

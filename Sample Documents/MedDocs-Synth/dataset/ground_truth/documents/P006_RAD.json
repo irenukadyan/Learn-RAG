@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P006",
+ "name_on_doc": "White, Erik S",
+ "dob": "1957-11-20",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "PU1463740",
+  "facility": "Pinecrest University Hospital"
+ },
+ "accession": "RAD90628248",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-09-18",
+ "view": "PA",
+ "findings": "The lungs are clear. No focal consolidation, pleural effusion or pneumothorax. Cardiomediastinal silhouette is within normal limits. Osseous structures are intact.",
+ "impression": [
+  "No acute cardiopulmonary abnormality."
+ ],
+ "radiologist": "Natalie Chaney",
+ "image": {
+  "source_file": "ada8c494.jpg",
+  "source_label": "No Finding",
+  "license": "CC BY 3.0",
+  "source_url": "https://github.com/ml-workgroup/covid-19-image-repository",
+  "doi": "10.6084/m9.figshare.12275009"
+ },
+ "negated_findings": [
+  "focal consolidation"
+ ],
+ "doc_id": "P006_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

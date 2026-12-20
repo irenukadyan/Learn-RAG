@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P014",
+ "name_on_doc": "BROWN, George",
+ "dob": "1984-07-25",
+ "sex": "M",
+ "identifiers": {
+  "mrn": "SA4408880",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "accession": "RAD46094290",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-05-28",
+ "view": "PA",
+ "findings": "Bilateral patchy peripheral and basilar-predominant airspace opacities. No large pleural effusion. No pneumothorax. Heart size normal.",
+ "impression": [
+  "Bilateral peripheral opacities, a pattern commonly reported with COVID-19 pneumonia; correlate with RT-PCR."
+ ],
+ "radiologist": "Isaiah Burns",
+ "image": {
+  "source_file": "covid-19-pneumonia-15-PA.jpg",
+  "source_label": "Pneumonia/Viral/COVID-19",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-15",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pneumothorax"
+ ],
+ "doc_id": "P014_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

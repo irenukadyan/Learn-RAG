@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P017",
+ "name_on_doc": "GARCIA, Denise",
+ "dob": "1955-09-05",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "SA7874653",
+  "facility": "St. Aurelia Community Hospital"
+ },
+ "accession": "RAD73705589",
+ "exam": "XR CHEST 2 VIEWS (PA AND LATERAL)",
+ "cpt": "71046",
+ "exam_date": "2026-07-26",
+ "view": "PA",
+ "findings": "Bilateral patchy peripheral and basilar-predominant airspace opacities. No large pleural effusion. No pneumothorax. Heart size normal.",
+ "impression": [
+  "Bilateral peripheral opacities, a pattern commonly reported with COVID-19 pneumonia; correlate with RT-PCR."
+ ],
+ "radiologist": "Natalie Chaney",
+ "image": {
+  "source_file": "covid-19-pneumonia-14-PA.png",
+  "source_label": "Pneumonia/Viral/COVID-19",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-14",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pneumothorax"
+ ],
+ "doc_id": "P017_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

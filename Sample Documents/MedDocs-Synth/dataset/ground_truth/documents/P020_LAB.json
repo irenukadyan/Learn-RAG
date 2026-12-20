@@ -1,0 +1,231 @@
+{
+ "doc_type": "lab_report",
+ "patient_id": "P020",
+ "name_on_doc": "DAY, RYAN D",
+ "dob": "1980-06-21",
+ "sex": "M",
+ "identifiers": {
+  "lab_patient_id": "L2-749052"
+ },
+ "accession": "L2261462630",
+ "collected": "2026-05-26",
+ "ordering_provider": "Jackie Maddox",
+ "ordering_npi": "1828927784",
+ "performing_lab": "NorthStar Diagnostic Services",
+ "results": [
+  {
+   "test": "WBC",
+   "value": 10.2,
+   "unit": "x10^3/uL",
+   "flag": "",
+   "ref_low": 4.0,
+   "ref_high": 11.0,
+   "loinc": "6690-2",
+   "critical": false
+  },
+  {
+   "test": "Hemoglobin",
+   "value": 10.6,
+   "unit": "g/dL",
+   "flag": "L",
+   "ref_low": 12.0,
+   "ref_high": 17.5,
+   "loinc": "718-7",
+   "critical": false
+  },
+  {
+   "test": "Hematocrit",
+   "value": 45.6,
+   "unit": "%",
+   "flag": "",
+   "ref_low": 36.0,
+   "ref_high": 52.0,
+   "loinc": "4544-3",
+   "critical": false
+  },
+  {
+   "test": "Platelets",
+   "value": 205,
+   "unit": "x10^3/uL",
+   "flag": "",
+   "ref_low": 150,
+   "ref_high": 400,
+   "loinc": "777-3",
+   "critical": false
+  },
+  {
+   "test": "Neutrophils %",
+   "value": 51.1,
+   "unit": "%",
+   "flag": "",
+   "ref_low": 40.0,
+   "ref_high": 75.0,
+   "loinc": "770-8",
+   "critical": false
+  },
+  {
+   "test": "Lymphocytes %",
+   "value": 38.5,
+   "unit": "%",
+   "flag": "",
+   "ref_low": 20.0,
+   "ref_high": 45.0,
+   "loinc": "736-9",
+   "critical": false
+  },
+  {
+   "test": "Sodium",
+   "value": 140.7,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 136,
+   "ref_high": 145,
+   "loinc": "2951-2",
+   "critical": false
+  },
+  {
+   "test": "Potassium",
+   "value": 3.9,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 3.5,
+   "ref_high": 5.1,
+   "loinc": "2823-3",
+   "critical": false
+  },
+  {
+   "test": "Chloride",
+   "value": 102.5,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 98,
+   "ref_high": 107,
+   "loinc": "2075-0",
+   "critical": false
+  },
+  {
+   "test": "CO2",
+   "value": 25.9,
+   "unit": "mmol/L",
+   "flag": "",
+   "ref_low": 22,
+   "ref_high": 29,
+   "loinc": "2028-9",
+   "critical": false
+  },
+  {
+   "test": "BUN",
+   "value": 16.4,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 7,
+   "ref_high": 20,
+   "loinc": "3094-0",
+   "critical": false
+  },
+  {
+   "test": "Creatinine",
+   "value": 0.8,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 0.6,
+   "ref_high": 1.3,
+   "loinc": "2160-0",
+   "critical": false
+  },
+  {
+   "test": "Glucose",
+   "value": 85.2,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 70,
+   "ref_high": 99,
+   "loinc": "2345-7",
+   "critical": false
+  },
+  {
+   "test": "Calcium",
+   "value": 9.3,
+   "unit": "mg/dL",
+   "flag": "",
+   "ref_low": 8.5,
+   "ref_high": 10.2,
+   "loinc": "17861-6",
+   "critical": false
+  },
+  {
+   "test": "AST",
+   "value": 21.3,
+   "unit": "U/L",
+   "flag": "",
+   "ref_low": 10,
+   "ref_high": 40,
+   "loinc": "1920-8",
+   "critical": false
+  },
+  {
+   "test": "ALT",
+   "value": 34.5,
+   "unit": "U/L",
+   "flag": "",
+   "ref_low": 7,
+   "ref_high": 56,
+   "loinc": "1742-6",
+   "critical": false
+  },
+  {
+   "test": "Albumin",
+   "value": 2.8,
+   "unit": "g/dL",
+   "flag": "L",
+   "ref_low": 3.5,
+   "ref_high": 5.0,
+   "loinc": "1751-7",
+   "critical": false
+  },
+  {
+   "test": "ESR",
+   "value": 59.7,
+   "unit": "mm/hr",
+   "flag": "H",
+   "ref_low": 0,
+   "ref_high": 20,
+   "loinc": "4537-7",
+   "critical": false
+  },
+  {
+   "test": "CRP",
+   "value": 60.9,
+   "unit": "mg/L",
+   "flag": "H",
+   "ref_low": 0.0,
+   "ref_high": 10.0,
+   "loinc": "1988-5",
+   "critical": false
+  }
+ ],
+ "trend": {
+  "test": "ESR",
+  "dates": [
+   "2026-05-26",
+   "2026-05-27",
+   "2026-05-28",
+   "2026-05-29",
+   "2026-05-30",
+   "2026-05-31"
+  ],
+  "values": [
+   59.7,
+   54.5,
+   49.4,
+   44.2,
+   39.0,
+   33.9
+  ]
+ },
+ "doc_id": "P020_LAB",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}

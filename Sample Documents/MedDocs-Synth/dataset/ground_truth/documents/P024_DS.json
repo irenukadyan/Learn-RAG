@@ -1,0 +1,82 @@
+{
+ "doc_type": "discharge_summary",
+ "patient_id": "P024",
+ "name_on_doc": "Miller, Jose S",
+ "dob": "1951-10-08",
+ "identifiers": {
+  "mrn": "PU6613319",
+  "facility": "Pinecrest University Hospital"
+ },
+ "admit_date": "2026-08-21",
+ "discharge_date": "2026-09-02",
+ "los_days": 12,
+ "attending": "Jacob Terry",
+ "consultant": "Erik Singleton",
+ "principal_dx": {
+  "code": "B59",
+  "description": "Pneumocystosis"
+ },
+ "secondary_dx": [
+  {
+   "code": "B20",
+   "description": "Human immunodeficiency virus [HIV] disease"
+  },
+  {
+   "code": "J96.01",
+   "description": "Acute respiratory failure with hypoxia"
+  }
+ ],
+ "procedures": [
+  {
+   "cpt": "71046",
+   "description": "Radiologic exam chest 2 views"
+  },
+  {
+   "cpt": "31624",
+   "description": "Bronchoscopy with bronchoalveolar lavage"
+  },
+  {
+   "cpt": "87281",
+   "description": "Pneumocystis carinii antigen detection"
+  }
+ ],
+ "discharge_meds": [
+  {
+   "drug": "Trimethoprim-sulfamethoxazole DS",
+   "dose": "2 tablets",
+   "route": "PO",
+   "frequency": "three times daily",
+   "duration": "to complete 21 days"
+  },
+  {
+   "drug": "Prednisone",
+   "dose": "20 mg",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "taper per schedule"
+  },
+  {
+   "drug": "Bictegravir/emtricitabine/tenofovir AF",
+   "dose": "1 tablet",
+   "route": "PO",
+   "frequency": "once daily",
+   "duration": "ongoing"
+  }
+ ],
+ "discharge_labs": {
+  "LDH": 417.9,
+  "CD4 Count": 607.2,
+  "WBC": 5.6,
+  "Lymphocytes, Absolute": 1.9,
+  "Albumin": 3.8
+ },
+ "pending_results": "HIV genotype resistance testing; HIV viral load.",
+ "followup_pcp_date": "2026-09-15",
+ "banner_only_on_page_1": false,
+ "doc_id": "P024_DS",
+ "pages": 2,
+ "pages_with_patient_identifiers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "package_id": "PKG11",
+ "file": "packages/PKG11.pdf",
+ "scan_quality": "scan",
+ "tags": [
+  "orphan_pages",
+  "multi_patient",
+  "cut_off_header",
+  "blank_page"
+ ],
+ "page_count": 16,
+ "patients": [
+  "P011",
+  "P014",
+  "P017"
+ ],
+ "orphan_pages": [
+  2,
+  4,
+  7,
+  9,
+  10,
+  13,
+  15,
+  16
+ ],
+ "non_patient_pages": [
+  8
+ ],
+ "segments": [
+  {
+   "doc_id": "P011_DS",
+   "doc_type": "discharge_summary",
+   "patient_id": "P011",
+   "start_page": 1,
+   "end_page": 2,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P011_NOTE",
+   "doc_type": "clinical_note",
+   "patient_id": "P011",
+   "start_page": 3,
+   "end_page": 4,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P011_RAD",
+   "doc_type": "radiology_report",
+   "patient_id": "P011",
+   "start_page": 5,
+   "end_page": 5,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P014_DS",
+   "doc_type": "discharge_summary",
+   "patient_id": "P014",
+   "start_page": 6,
+   "end_page": 7,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": null,
+   "doc_type": "blank_page",
+   "patient_id": null,
+   "start_page": 8,
+   "end_page": 8,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P014_NOTE",
+   "doc_type": "clinical_note",
+   "patient_id": "P014",
+   "start_page": 9,
+   "end_page": 10,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P014_RAD",
+   "doc_type": "radiology_report",
+   "patient_id": "P014",
+   "start_page": 11,
+   "end_page": 11,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P017_DS",
+   "doc_type": "discharge_summary",
+   "patient_id": "P017",
+   "start_page": 12,
+   "end_page": 13,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P017_NOTE",
+   "doc_type": "clinical_note",
+   "patient_id": "P017",
+   "start_page": 14,
+   "end_page": 15,
+   "is_duplicate": false
+  },
+  {
+   "doc_id": "P017_RAD",
+   "doc_type": "radiology_report",
+   "patient_id": "P017",
+   "start_page": 16,
+   "end_page": 16,
+   "is_duplicate": false
+  }
+ ],
+ "pages": [
+  {
+   "source_doc_id": "P011_DS",
+   "source_page": 1,
+   "doc_type": "discharge_summary",
+   "patient_id": "P011",
+   "has_patient_identifier": true,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 1
+  },
+  {
+   "source_doc_id": "P011_DS",
+   "source_page": 2,
+   "doc_type": "discharge_summary",
+   "patient_id": "P011",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 2
+  },
+  {
+   "source_doc_id": "P011_NOTE",
+   "source_page": 1,
+   "doc_type": "clinical_note",
+   "patient_id": "P011",
+   "has_patient_identifier": true,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 3
+  },
+  {
+   "source_doc_id": "P011_NOTE",
+   "source_page": 2,
+   "doc_type": "clinical_note",
+   "patient_id": "P011",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 4
+  },
+  {
+   "source_doc_id": "P011_RAD",
+   "source_page": 1,
+   "doc_type": "radiology_report",
+   "patient_id": "P011",
+   "has_patient_identifier": true,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 5
+  },
+  {
+   "source_doc_id": "P014_DS",
+   "source_page": 1,
+   "doc_type": "discharge_summary",
+   "patient_id": "P014",
+   "has_patient_identifier": true,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 6
+  },
+  {
+   "source_doc_id": "P014_DS",
+   "source_page": 2,
+   "doc_type": "discharge_summary",
+   "patient_id": "P014",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 7
+  },
+  {
+   "source_doc_id": null,
+   "source_page": null,
+   "doc_type": "blank_page",
+   "patient_id": null,
+   "has_patient_identifier": false,
+   "rotation": 0,
+   "header_cut_off": false,
+   "duplicate_of": null,
+   "page": 8
+  },
+  {
+   "source_doc_id": "P014_NOTE",
+   "source_page": 1,
+   "doc_type": "clinical_note",
+   "patient_id": "P014",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": true,
+   "page": 9
+  },
+  {
+   "source_doc_id": "P014_NOTE",
+   "source_page": 2,
+   "doc_type": "clinical_note",
+   "patient_id": "P014",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 10
+  },
+  {
+   "source_doc_id": "P014_RAD",
+   "source_page": 1,
+   "doc_type": "radiology_report",
+   "patient_id": "P014",
+   "has_patient_identifier": true,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 11
+  },
+  {
+   "source_doc_id": "P017_DS",
+   "source_page": 1,
+   "doc_type": "discharge_summary",
+   "patient_id": "P017",
+   "has_patient_identifier": true,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 12
+  },
+  {
+   "source_doc_id": "P017_DS",
+   "source_page": 2,
+   "doc_type": "discharge_summary",
+   "patient_id": "P017",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 13
+  },
+  {
+   "source_doc_id": "P017_NOTE",
+   "source_page": 1,
+   "doc_type": "clinical_note",
+   "patient_id": "P017",
+   "has_patient_identifier": true,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 14
+  },
+  {
+   "source_doc_id": "P017_NOTE",
+   "source_page": 2,
+   "doc_type": "clinical_note",
+   "patient_id": "P017",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": false,
+   "page": 15
+  },
+  {
+   "source_doc_id": "P017_RAD",
+   "source_page": 1,
+   "doc_type": "radiology_report",
+   "patient_id": "P017",
+   "has_patient_identifier": false,
+   "duplicate_of": null,
+   "rotation": 0,
+   "header_cut_off": true,
+   "page": 16
+  }
+ ]
+}

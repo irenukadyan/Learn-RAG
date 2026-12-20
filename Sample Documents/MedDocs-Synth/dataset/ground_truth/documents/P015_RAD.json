@@ -1,0 +1,36 @@
+{
+ "doc_type": "radiology_report",
+ "patient_id": "P015",
+ "name_on_doc": "Mccormick, Audrey L",
+ "dob": "1975-06-25",
+ "sex": "F",
+ "identifiers": {
+  "mrn": "PU7751931",
+  "facility": "Pinecrest University Hospital"
+ },
+ "accession": "RAD46308897",
+ "exam": "XR CHEST 1 VIEW (AP PORTABLE)",
+ "cpt": "71045",
+ "exam_date": "2026-06-23",
+ "view": "AP",
+ "findings": "Bilateral patchy peripheral and basilar-predominant airspace opacities. No large pleural effusion. No pneumothorax. Heart size normal.",
+ "impression": [
+  "Bilateral peripheral opacities, a pattern commonly reported with COVID-19 pneumonia; correlate with RT-PCR."
+ ],
+ "radiologist": "Ian Berg",
+ "image": {
+  "source_file": "covid-19-pneumonia-2.jpg",
+  "source_label": "Pneumonia/Viral/COVID-19",
+  "license": "CC BY-NC-SA",
+  "source_url": "https://radiopaedia.org/cases/covid-19-pneumonia-2",
+  "doi": ""
+ },
+ "negated_findings": [
+  "pneumothorax"
+ ],
+ "doc_id": "P015_RAD",
+ "pages": 1,
+ "pages_with_patient_identifiers": [
+  1
+ ]
+}
