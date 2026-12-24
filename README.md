@@ -141,3 +141,12 @@ Every repository in this ecosystem was designed around explicit production trade
 | **5. Dynamic Role-to-Group Indirection over Chunk-Level RBAC** (`Repo 3`) | Stamping mutable `allowed_roles` arrays onto millions of vector chunks. | Chunk-level RBAC forces slow, expensive metadata re-indexing across millions of vectors every time an admin adds or revokes a role. Indexing immutable `doc_type` tags and resolving `user_role -> allowed_doc_types` dynamically at the gateway (`<0.1 ms`) applies permission changes globally on the very next query. |
 | **6. Polyglot Rust (`Axum`) + Python Gateway** (`Repo 3`) | Pure Python (FastAPI) or pure Rust for the entire security proxy. | Pure Python introduces GIL contention and GC latency spikes on high-throughput header checks, regex secret scanning, and cache lookups, while pure Rust slows iteration on NLP policies. Rust (`Axum`) at the perimeter (`<1 ms`, ~20 MB RAM) + Python policy packs delivers both bare-metal speed and rapid AI agility. |
 | **7. MCP Plugin Server & Progressive Skills** (`Repo 4`) | Binding 50+ tools directly to the LLM and stuffing 20 pages of rules into one prompt. | Bloated tool schemas and monolithic prompts cause instruction dilution and waste tokens on irrelevant industries. A JSON-RPC MCP server with paginated URIs and on-demand Markdown skill playbooks loads only the triggered domain rules at runtime while enabling zero-code industry onboarding. |
+
+### 4-Tier Multi-Tenant & HIPAA Access Control Matrix
+
+| Access Tier | Enforcement Mechanism | Why It Scales Without Re-Indexing |
+| :--- | :--- | :--- |
+| **1. Tenant Isolation** | `tenant_id` filter + **PostgreSQL Row-Level Security (RLS)** + cache key prefix | Guarantees hard cryptographic/database separation across enterprise tenants. |
+| **2. Role-to-`doc_type` RBAC** | Immutable `doc_type` on chunks + dynamic `role_doc_permissions` in Policy JSON | Adding or revoking roles takes `<0.1 ms` with zero vector re-indexing. |
+| **3. Patient & Department ABAC** | `provider_patient_assignments` join + `department_id` filter | Ensures physicians only retrieve notes for their assigned patients or department. |
+| **4. Purpose-of-Use & Break-Glass** | `EMERGENCY_BREAK_GLASS` claim + mandatory reason + immutable audit log + `user_id`-scoped cache | Enables life-saving emergency access with tamper-evident HIPAA compliance auditing and zero cross-user cache leakage. |
