@@ -89,5 +89,31 @@ This document captures all 11 core architectural questions, design trade-offs, f
 ## Topic 4: Multi-Agent & MCP Orchestration (`mcp-domain-agents`)
 
 ### Q11. Why use JSON-RPC MCP with paginated URIs and progressive Markdown skills instead of loading all tools and rules into one giant prompt?
-* **Architecture Choice:** Extensible **JSON-RPC 2.0 MCP Server** (`@register_mcp_tool` plugin discovery + paginated URIs `domain://entities/{id}/docs?offset=0&limit=5`), **Progressive Skill Disclosure** (`skills/*.md`), and **Strict JSON Inter-Agent Handoffs** (`configs/agents.json`).
+* **Architecture Choice:** Extensible **JSON-RPC 2.0 MCP Server** (`@register_mcp_tool` plugin discovery + paginated URIs `domain://entities/{id}/docs?offset=0&limit=5`), **Progressive Skill Disclosure** (`skills/*.md`), and **Declarative Agent Configs** (`configs/agents.json`).
 * **Trade-Offs & Why It Wins:**
+  * **Context Rot & Instruction Dilution:** Loading 50+ tool schemas and 20 pages of domain compliance rules upfront bloats base system prompts, degrades LLM instruction-following accuracy, and wastes input tokens on irrelevant industries.
+  * **Progressive Skill Disclosure:** Base agent system prompts stay compact (~150 tokens), while domain-specific Markdown playbooks (`billing_audit.md` vs. `three_way_match.md`) inject dynamically at runtime only when triggered.
+  * **Paginated Resource URIs:** Exposing `offset` and `limit` parameters on `read_paginated_docs` prevents a single MCP tool call from dumping a 100-page archive into the agent's context window.
+
+### Q12. Why enforce strict JSON inter-agent handoffs (`Specialist -> Auditor`) instead of letting sub-agents communicate in natural language prose?
+* **Architecture Choice:** Two-stage Supervisor pipeline (`configs/agents.json`) where the fast-tier **Specialist Agent** (`openai/gpt-oss-20b`) outputs a strict JSON schema (`json_mode=True`) containing `extracted_facts` and `potential_discrepancies`, which is then passed to the reasoning-tier **Auditor Agent** (`openai/gpt-oss-120b`).
+* **Trade-Offs & Why It Wins:**
+  * **Zero Prose Truncation or Dropped Numbers:** Free-text summaries between agents frequently drop line-item CPT codes, dates, or dollar amounts when compressed, causing downstream compliance rules to misfire.
+  * **Model-Tier Cost Optimization:** Using a fast, low-cost model (`20B`) for structured JSON extraction and reserving the heavy reasoning model (`120B`) solely for final policy reconciliation cuts end-to-end latency and inference cost by ~60%.
+
+### Q13. How does your architecture allow teams to onboard new industries or custom tools without modifying core orchestration code?
+* **Architecture Choice:** **Domain Packs** (`domain_packs/<domain>/config.json` + `skills/*.md`) paired with a **Decorator Plugin Registry** (`@register_mcp_tool` in `custom_tools/`).
+* **Trade-Offs & Why It Wins:**
+  * **Zero-Code Domain Onboarding:** Adding a new vertical (e.g., Legal Contract Review or Insurance Claims) requires copying a Domain Pack folder, defining `role_doc_permissions` and `pii_redaction_rules` in JSON, and adding Markdown audit rules in `skills/`.
+  * **Auto-Discovered Tool Plugins:** Engineers drop Python functions decorated with `@register_mcp_tool` into `custom_tools/`; `DomainMCPServer` dynamically imports them via `pkgutil` and exposes them in `tools/list` without touching server routing code.
+
+---
+
+## Topic 5: Production Scaling & Operations Summary
+
+| Operational Dimension | Local Zero-Dependency Mode | Enterprise Production Scale |
+| :--- | :--- | :--- |
+| **Database & Search** | SQLite (WAL mode) + JSON chunk index | Unified **PostgreSQL 17 + `pgvector` (HNSW) + ParadeDB Rust BM25** with Row-Level Security (RLS) |
+| **LLM & Vision Providers (BYOM)** | OpenAI-compatible Groq endpoints (`openai/gpt-oss-20b`, `120b`, `qwen/qwen3.8-27b`) | Air-gapped private VPC (**vLLM** / **Ollama**) or **Azure OpenAI** configured via JSON `base_url` |
+| **Resilience & Concurrency** | `requests.Session()` pooling, Jittered 429 Backoff, `ThreadPoolExecutor`, JSONL Dead-Letter Queue (DLQ) | Distributed Kafka/SQS workers + Redis role-scoped cache + OpenTelemetry tracing |
+
