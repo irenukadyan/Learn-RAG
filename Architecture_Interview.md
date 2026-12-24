@@ -117,3 +117,23 @@ This document captures all 11 core architectural questions, design trade-offs, f
 | **LLM & Vision Providers (BYOM)** | OpenAI-compatible Groq endpoints (`openai/gpt-oss-20b`, `120b`, `qwen/qwen3.8-27b`) | Air-gapped private VPC (**vLLM** / **Ollama**) or **Azure OpenAI** configured via JSON `base_url` |
 | **Resilience & Concurrency** | `requests.Session()` pooling, Jittered 429 Backoff, `ThreadPoolExecutor`, JSONL Dead-Letter Queue (DLQ) | Distributed Kafka/SQS workers + Redis role-scoped cache + OpenTelemetry tracing |
 
+---
+
+## Topic 6: Context Augmentation & Prompt Assembly (`adaptive-hybrid-rag` + `llm-guardrail-gateway`)
+
+### Q14. Why is naive concatenation of top-K chunks insufficient for production RAG augmentation?
+* **Architecture Choice:** Six-layer **Structured Context Augmentation** combining:
+  1. **Contextual Retrieval Prefixing:** Stamps `[Entity: ME-001 | File: P001_BILL.md | DocType: itemized_bill]` onto every chunk.
+  2. **Parent-Child & `+/-1` Neighbor Window Expansion:** Indexes 220-char child snippets for search precision, then injects full parent blocks plus adjacent chunks (`idx-1, idx, idx+1`) so split tables and totals remain whole.
+  3. **Structured Entity Manifest Injection:** Injects `{"doc_counts_by_type": {...}, "total_authorized_tokens": ...}` so the LLM knows globally which documents exist for that entity.
+  4. **Knowledge Graph Subgraph Augmentation:** Appends `(Entity) --[RELATION]--> (Entity)` triples alongside text chunks for multi-hop cross-document reasoning.
+  5. **`<untrusted_document>` XML Sandboxing:** Isolates all external document text inside XML tags with explicit system-prompt boundaries so hidden PDF instructions cannot hijack generation.
+  6. **KV-Cache-Friendly Prefix Ordering:** Places static system instructions and retrieved context *before* dynamic follow-up turns to maximize provider prompt-prefix caching.
+* **Trade-Offs & Why It Wins:** Concatenating raw chunks leaves the LLM blind to document boundaries, causes cross-entity mix-ups, breaks multi-page tables, and leaves the model vulnerable to indirect prompt injections.
+
+### Q15. How do you mitigate "Lost-in-the-Middle" attention drops and context bloat on large retrieved sets?
+* **Architecture Choice:** **U-Shaped Reordering**, **Selective Sentence/Boilerplate Compression**, and **Inline Provenance Tagging (`[doc:chunk]`)**.
+* **Trade-Offs & Why It Wins:**
+  * **Lost-in-the-Middle Reordering:** LLMs attend strongest to the start and end of long context windows. Placing the highest-ranked chunks at the top and bottom edges (`[rank_1, rank_3, rank_5, rank_4, rank_2]`) improves recall on multi-document synthesis.
+  * **Selective Compression:** Stripping repetitive legal/billing boilerplate via a fast-tier model (`openai/gpt-oss-20b`) before calling the reasoning model (`120B`) reduces input token cost and sharpens attention.
+  * **Inline Citation Anchoring:** Wrapping blocks with explicit source tags (`<doc file="P001_BILL.md" chunk="2">`) enables verifiable claim-level citations and automated Layer-6 grounding checks.
