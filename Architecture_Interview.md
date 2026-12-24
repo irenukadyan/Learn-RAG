@@ -1,10 +1,10 @@
 # System Architecture & Design Trade-Offs: Mock Interview Q&A
 
 This document captures all 11 core architectural questions, design trade-offs, failure modes, and systems decisions across our 4-repository Enterprise Document Intelligence & Agentic AI Platform:
-1. **[`multimodal-doc-ingest`](https://github.com)** — Multimodal PDF/VLM Ingestion & Master Entity Resolution (MPI/MDM)
-2. **[`adaptive-hybrid-rag`](https://github.com)** — Token-Budget Adaptive Router, Hybrid RRF Search, GraphRAG & 4-Layer Memory
-3. **[`llm-guardrail-gateway`](https://github.com)** — Polyglot Rust (`Axum`) + Python 6-Layer Security Proxy & Role-Scoped Cache
-4. **[`mcp-domain-agents`](https://github.com)** — Extensible JSON-RPC MCP Server, Progressive Skills & Multi-Agent Supervisor
+1. **[`multimodal-doc-ingest`](https://github.com/irenukadyan/multimodal-doc-ingest)** — Multimodal PDF/VLM Ingestion & Master Entity Resolution (MPI/MDM)
+2. **[`adaptive-hybrid-rag`](https://github.com/irenukadyan/adaptive-hybrid-rag)** — Token-Budget Adaptive Router, Hybrid RRF Search, GraphRAG & 4-Layer Memory
+3. **[`llm-guardrail-gateway`](https://github.com/irenukadyan/llm-guardrail-gateway)** — Polyglot Rust (`Axum`) + Python 6-Layer Security Proxy & Role-Scoped Cache
+4. **[`mcp-domain-agents`](https://github.com/irenukadyan/mcp-domain-agents)** — Extensible JSON-RPC MCP Server, Progressive Skills & Multi-Agent Supervisor
 
 ---
 
