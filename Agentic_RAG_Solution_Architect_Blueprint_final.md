@@ -182,3 +182,28 @@ Never write separate guardrail codebases per industry—enforce all 6 guardrail 
 1. **Edge Security & Guardrail Gateway:** Migrate Python regex/RBAC middleware to **Rust (`Axum` + `Tokio`)** (~20 MB RAM, <1 ms overhead).
 2. **High-Throughput Ingestion & Chunking:** Migrate PDF parsing and tokenization to **Rust (`pdfium-render` + `Rayon` + `tokenizers`)** to bypass Python's GIL across multi-core workers.
 3. **Unified Storage & Hybrid Search:** Consolidate relational metadata, vector embeddings, and Rust-powered BM25 search into **PostgreSQL + `pgvector` + ParadeDB (`pg_search`)** (or **Qdrant**), minimizing infrastructure RAM footprint.
+
+
+---
+
+## 8. Principal-Level Architectural Trade-Offs & 4-Tier Governance (PDP / PEP Split)
+
+### 8.1 Core Systems Trade-Offs Matrix
+
+| Architectural Decision | Rejected Alternative | Why Our Architecture Wins in Production |
+| :--- | :--- | :--- |
+| **Decoupled Ingestion vs. Retrieval** (`Repo 1` vs. `Repo 2`) | Coupling VLM OCR and chunking inside the online RAG service. | Isolates bursty VLM/rate-limit failures via Dead-Letter Queues (`dlq_errors.jsonl`), enables independent horizontal scaling, and allows clients to bring pre-extracted Markdown without touching ingestion code. |
+| **Page-Level Digital vs. 300-DPI VLM Triage** (`Repo 1`) | Running VLM OCR blindly on every PDF page. | Deterministic `layout=True` extraction prevents probabilistic digit hallucinations (`8.3` -> `9.3`) on clean text, while 300-DPI inline chart cropping captures dense clinical/financial plots at a fraction of VLM latency and cost. |
+| **3-Zone HITL Entity Resolver** (`Repo 1`) | Auto-merging records above a single fuzzy-match threshold (`75%`). | Automates high-confidence matches (`>=85%`) while routing `50%–85%` gray-zone matches to Human-in-the-Loop, preventing catastrophic cross-patient/vendor record merges. |
+| **20k-Token Adaptive Router & RRF (`k=60`)** (`Repo 2`) | Chunking 100% of documents and fusing cosine + BM25 via fixed linear weights. | Direct Markdown injection below 20k tokens eliminates chunking loss; above 20k tokens, Reciprocal Rank Fusion (`k=60`) + exact domain-code boosts avoids brittle scale mismatches between cosine (`0–1`) and BM25 (`0–25+`). |
+| **Dynamic Role-to-Group Indirection** (`Repo 3` + `Repo 2`) | Stamping mutable `allowed_roles` arrays onto millions of vector chunks. | Chunks store only immutable document facts (`tenant_id`, `master_entity_id`, `doc_type`, `department_id`); mutable permissions resolve dynamically at query time (`<0.1 ms`) with zero vector re-indexing. |
+| **Polyglot Rust (`Axum`) + Python Gateway** (`Repo 3`) | Pure Python (FastAPI) or pure Rust for the entire security proxy. | Rust (`Axum`) handles edge routing, regex secret scanning, and cache lookups in `<1 ms` (~20 MB RAM) without GIL contention, while Python enables rapid iteration on semantic LLM judges and domain policy packs. |
+| **MCP Plugin Server & Progressive Skills** (`Repo 4`) | Binding 50+ tools directly to the LLM and stuffing 20 pages of rules into one prompt. | JSON-RPC MCP tools + on-demand Markdown skill playbooks prevent instruction dilution, save input tokens, and allow zero-code onboarding of new industries. |
+
+### 8.2 4-Tier Access Control & Policy Decision / Enforcement Split (NIST ABAC)
+To enforce HIPAA Minimum Necessary and multi-tenant isolation without duplicating security logic, governance is split between a **Policy Decision Point (PDP)** in `llm-guardrail-gateway` and a **Policy Enforcement Point (PEP)** in `adaptive-hybrid-rag`:
+
+1. **Tier 1 — Tenant Isolation:** Enforced via `tenant_id` in query filters, **PostgreSQL Row-Level Security (`CREATE POLICY tenant_isolation`)**, and SHA-256 cache key prefixes.
+2. **Tier 2 — Role-to-`doc_type` RBAC:** Dynamic `role_doc_permissions` maps roles (`physician`, `auditor`, `ap_clerk`) to immutable chunk `doc_type` tags at query time.
+3. **Tier 3 — Patient-Level Care-Team & Department ABAC:** Resolves `provider_patient_assignments` (`DR_SMITH -> ME-001`) and `department_id` before any chunk enters the LLM context window (`BLOCKED_BY_PEP` if unassigned).
+4. **Tier 4 — Purpose-of-Use & Audited Break-Glass Override:** Supports `purpose_of_use=EMERGENCY_BREAK_GLASS` when paired with a mandatory emergency reason code—writing an immutable audit event (`break_glass_audit.jsonl` / SIEM) and isolating the response in a **`user_id + purpose`-scoped SHA-256 cache key** so emergency data never leaks into standard cache hits.
