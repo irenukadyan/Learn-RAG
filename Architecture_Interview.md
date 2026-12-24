@@ -137,3 +137,21 @@ This document captures all 11 core architectural questions, design trade-offs, f
   * **Lost-in-the-Middle Reordering:** LLMs attend strongest to the start and end of long context windows. Placing the highest-ranked chunks at the top and bottom edges (`[rank_1, rank_3, rank_5, rank_4, rank_2]`) improves recall on multi-document synthesis.
   * **Selective Compression:** Stripping repetitive legal/billing boilerplate via a fast-tier model (`openai/gpt-oss-20b`) before calling the reasoning model (`120B`) reduces input token cost and sharpens attention.
   * **Inline Citation Anchoring:** Wrapping blocks with explicit source tags (`<doc file="P001_BILL.md" chunk="2">`) enables verifiable claim-level citations and automated Layer-6 grounding checks.
+
+
+---
+
+## Topic 7: Production Hardening & Enterprise Readiness Roadmap
+
+### Q14. Why do your 5 repositories default to SQLite (WAL) and zero-DLL TF-cosine locally, and how do you upgrade them to multi-node cloud scale?
+* **Architecture Choice:** Dual-mode storage & retrieval abstraction—zero-dependency local mode (`SQLite WAL` + JSON indexes + pure-Python TF-cosine) paired with ready-to-deploy production database schemas (`infra/docker-compose.yml` and `infra/schema.sql` for **PostgreSQL 17 + `pgvector` HNSW + ParadeDB Rust BM25 + Redis**).
+* **Trade-Offs & Why It Wins:**
+  * **Zero-Friction Evaluation:** Developers and enterprise evaluators can clone and run every unit test and demo on locked-down Windows/Linux laptops in under 60 seconds without C++ build tools, GPU drivers, or Docker overhead.
+  * **Cloud-Scale Upgrade Path:** In production Kubernetes clusters, pointing `DATABASE_URL` to PostgreSQL + ParadeDB activates database-enforced **Row-Level Security (RLS)**, HNSW vector indexing (`bge-large` / `text-embedding-3-small`), Rust Tantivy BM25 search, and shared **Redis** role-scoped caching across horizontally scaled API pods.
+
+### Q15. How do you harden authentication and prevent role-header spoofing (`x-user-role`) in production?
+* **Architecture Choice:** Replace raw `x-tenant-id` / `x-user-role` HTTP header extraction in `llm-guardrail-gateway` (`Rust Axum`) and `ai-platform-studio` (`FastAPI`) with **cryptographic JWT / OAuth2 verification** (`jsonwebtoken` crate + IdP JWKS keys from Okta, Auth0, or Azure AD).
+* **Trade-Offs & Why It Wins:**
+  * Trusting raw client headers is fine for internal service-to-service demos, but an external caller could spoof `x-user-role: physician` or `admin`.
+  * Validating signed JWT claims at the Rust edge proxy in ` $10,000`) surface in a dedicated reviewer queue (`Approve / Merge / Reject` with immutable audit logs) rather than silently failing or corrupting records.
+  * **End-to-End Telemetry:** Emitting OpenTelemetry spans across Rust edge latency, cache hit ratios, token spend per tenant, and retrieval grounding scores gives SRE and FinOps teams real-time visibility into cost and accuracy.

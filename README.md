@@ -95,3 +95,15 @@ cp .env.example .env
 python 01_chunking_strategies.py
 python 07_guardrails_rbac_cache.py
 ```
+---
+
+## 6. Enterprise Production Hardening Roadmap (Local MVP vs. Multi-Tenant SaaS)
+
+All 5 modular repositories ship with zero-dependency local defaults (SQLite WAL, JSON indexes, header-based RBAC) so any team can clone, test, and benchmark the architecture in minutes. Before deploying to a multi-user enterprise cloud or commercial SaaS environment, apply these four targeted upgrades:
+
+| Pillar | Current Local / Single-Node Mode | Enterprise Cloud Production Upgrade |
+| :--- | :--- | :--- |
+| **1. Cryptographic Auth** | Reads `x-tenant-id` and `x-user-role` headers directly for rapid testing. | Verify signed **JWT / OAuth2 tokens** (Okta, Auth0, Azure AD) inside the Rust `Axum` / FastAPI middleware so callers cannot spoof roles. |
+| **2. Distributed Data & Embeddings** | SQLite (WAL mode) + JSON indexes + zero-DLL TF-cosine similarity. | Point storage adapters to **PostgreSQL 17 + `pgvector` (HNSW) + ParadeDB Rust BM25 + Redis** (`infra/schema.sql`) with dense neural embeddings (`bge-large` / `text-embedding-3-small`). |
+| **3. Interactive HITL & Alerting** | Flags ambiguous MPI matches (`50–85%`), ungrounded outputs, and `dlq_errors.jsonl` in SQLite. | Wire an **HITL Approval Queue UI** in `ai-platform-studio` (`Approve / Merge / Reject` with audit trails) plus Slack/PagerDuty webhooks for DLQ alerts. |
+| **4. Deep Guardrails & Telemetry** | Regex + optional LLM judge (`openai/gpt-oss-safeguard-20b`) + stdout logs. | Add **Base64/Unicode homoglyph normalization** before regex filters, **Microsoft Presidio NER** for unstructured PII (names/addresses), and **OpenTelemetry / Langfuse** tracing. |
