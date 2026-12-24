@@ -46,10 +46,10 @@ This repository houses the progressive engineering benchmarks (`01` through `09`
 
 | Repository | Focus Area | Key Engineering Highlights |
 | :--- | :--- | :--- |
-| **[`multimodal-doc-ingest`](https://github.com)** | **Multimodal Ingestion & MDM** | Adaptive PDF/VLM triage, 300-DPI inline chart crops, cross-page table stitching, SHA-256 deduplication, indirect injection quarantine & 3-zone Master Entity Index (`ME-001`). |
-| **[`adaptive-hybrid-rag`](https://github.com)** | **Retrieval, GraphRAG & Memory** | 20k-token Direct-vs-RAG router, row-atomic header-repeating table chunking, Reciprocal Rank Fusion (`k=60`), GraphRAG triples, unified `pgvector` + ParadeDB BM25 schema & 4-layer memory. |
-| **[`llm-guardrail-gateway`](https://github.com)** | **Edge Security & Role Cache** | Polyglot **Rust (`Axum`)** + **Python** 6-layer guardrail proxy, hot-swappable HIPAA/PCI policy packs, `<untrusted_document>` XML sandboxing, dynamic RBAC/ABAC & role-scoped caching. |
-| **[`mcp-domain-agents`](https://github.com)** | **Agentic & MCP Orchestration** | JSON-RPC 2.0 MCP server with `@register_mcp_tool` plugin registry, paginated resource URIs, on-demand Markdown skill playbooks & Supervisor JSON inter-agent handoffs. |
+| **[`multimodal-doc-ingest`](https://github.com/irenukadyan/multimodal-doc-ingest)** | **Multimodal Ingestion & MDM** | Adaptive PDF/VLM triage, 300-DPI inline chart crops, cross-page table stitching, SHA-256 deduplication, indirect injection quarantine & 3-zone Master Entity Index (`ME-001`). |
+| **[`adaptive-hybrid-rag`](https://github.com/irenukadyan/adaptive-hybrid-rag)** | **Retrieval, GraphRAG & Memory** | 20k-token Direct-vs-RAG router, row-atomic header-repeating table chunking, Reciprocal Rank Fusion (`k=60`), GraphRAG triples, unified `pgvector` + ParadeDB BM25 schema & 4-layer memory. |
+| **[`llm-guardrail-gateway`](https://github.com/irenukadyan/llm-guardrail-gateway)** | **Edge Security & Role Cache** | Polyglot **Rust (`Axum`)** + **Python** 6-layer guardrail proxy, hot-swappable HIPAA/PCI policy packs, `<untrusted_document>` XML sandboxing, dynamic RBAC/ABAC & role-scoped caching. |
+| **[`mcp-domain-agents`](https://github.com/irenukadyan/mcp-domain-agents)** | **Agentic & MCP Orchestration** | JSON-RPC 2.0 MCP server with `@register_mcp_tool` plugin registry, paginated resource URIs, on-demand Markdown skill playbooks & Supervisor JSON inter-agent handoffs. |
 
 ---
 
